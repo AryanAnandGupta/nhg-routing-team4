@@ -1,0 +1,5 @@
+M2 floor: 261 orders in one pool, 45 stores with 2+ delivery days; head start 29259 legal routes; our M2 plan 6261
+  pass 1 round   1: LP   5680.7  best reduced cost  -749.00  routes 29259  scout 102.7s  total   1.8 min
+  pass 1 round   2: LP   5680.7  best reduced cost  -677.85  routes 29359  scout  24.4s  total   2.2 min
+  pass 1 round   3: LP   5670.6  best reduced cost  -965.11  routes 29459  scout  31.6s  total   2.7 min
+  pass 1 round   5: LP   5656.9  best reduced cost  -777.59  routes 29659  scout  24.2s  total   3.6 min

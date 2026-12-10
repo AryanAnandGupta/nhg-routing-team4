@@ -1,0 +1,13 @@
+Mon: 43 orders, 34 distinct zips, plan 4 routes, stops/route 10.8 (max 14), plan miles 1338
+  stops taking exactly 30 min: 41/43
+  round 10: LP 1338.0, routes 587, LP time 0.1s, pricing time 6.4s
+  round 20: LP 1338.0, routes 1187, LP time 0.2s, pricing time 14.4s
+  round 30: LP 1338.0, routes 1787, LP time 0.4s, pricing time 23.4s
+  round 40: LP 1338.0, routes 2387, LP time 0.7s, pricing time 33.5s
+  round 50: LP 1338.0, routes 2987, LP time 1.1s, pricing time 43.3s
+  round 60: LP 1328.7, routes 3587, LP time 1.6s, pricing time 52.2s
+  round 70: LP 1328.7, routes 4152, LP time 2.3s, pricing time 61.0s
+  round 80: LP 1327.8, routes 4564, LP time 3.0s, pricing time 69.0s
+  round 90: LP 1327.8, routes 4831, LP time 3.8s, pricing time 77.1s
+HEURISTIC PHASE: 94 rounds, 85s total (LP 4.2s, pricing 80.6s), LP 1327.8, 4869 routes, stalled=True
+EXACT SEARCH budget 300,000 labels: 25s, finished=False, improving routes found=0

@@ -1,0 +1,16 @@
+# Source and docs: stored with LF.
+* text=auto eol=lf
+*.py   text eol=lf
+*.md   text eol=lf
+*.yml  text eol=lf
+*.pdf  binary
+*.png  binary
+
+# Saved results and logs: stored byte for byte, exactly as the code wrote them.
+# Python's csv module always writes CRLF, so converting these would make every
+# rerun look like a change. Stored as-is, a rerun that gives the same results
+# leaves `git status` clean.
+Code/results/**    -text
+Code/m3/logs/**    -text
+Code/m3/results/** -text
+docs/M3/source_logs/** -text

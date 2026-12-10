@@ -1,0 +1,62 @@
+Fri routes all: 47 orders, our plan 1244 miles; notebook = itself + 8 nearest
+  round   1: cost   1244.0  routes known 51     2.4s
+  round   2: cost   1244.0  routes known 91     4.9s
+  round   3: cost   1244.0  routes known 131     7.5s
+  round   5: cost   1244.0  routes known 211    12.2s
+  round  10: cost   1244.0  routes known 411    24.5s
+  round  15: cost   1244.0  routes known 611    36.7s
+  round  20: cost   1244.0  routes known 811    49.3s
+  round  25: cost   1244.0  routes known 1011    61.5s
+  round  30: cost   1244.0  routes known 1211    73.7s
+  round  35: cost   1244.0  routes known 1411    86.6s
+  round  40: cost   1244.0  routes known 1611    99.0s
+  round  45: cost   1244.0  routes known 1811   111.1s
+  round  50: cost   1244.0  routes known 2011   123.2s
+  round  55: cost   1244.0  routes known 2211   135.5s
+  round  60: cost   1244.0  routes known 2411   145.7s
+  round  65: cost   1244.0  routes known 2611   156.5s
+  round  70: cost   1244.0  routes known 2811   168.5s
+  round  75: cost   1244.0  routes known 3011   180.7s
+  round  80: cost   1230.6  routes known 3211   189.7s
+  round  85: cost   1225.7  routes known 3411   199.2s
+  round  90: cost   1215.5  routes known 3611   208.6s
+  round  95: cost   1188.3  routes known 3811   222.7s
+  round 100: cost   1181.6  routes known 4011   253.3s
+  round 105: cost   1174.8  routes known 4211   267.2s
+  round 110: cost   1172.8  routes known 4411   275.6s
+  round 115: cost   1166.0  routes known 4611   287.1s
+  round 120: cost   1163.8  routes known 4811   299.1s
+  round 125: cost   1159.8  routes known 5011   309.6s
+  round 130: cost   1157.0  routes known 5211   318.1s
+  round 135: cost   1156.5  routes known 5411   326.4s
+  round 140: cost   1155.8  routes known 5585   336.9s
+  round 142: cost   1155.8  scout found nothing -> floor
+FLOOR 1155.8  (our plan 1244, gap 7.6%)  142 rounds, 341.3s (2.35s per scout trip); routes with a repeat 3533 of 5643
+final mix:
+  0.96 x   215 mi  Lawrence > Portland > Salem > Reading
+  0.67 x   344 mi  Tolland > East Hartford > East Hartford > East Hartford > Hartford > Hartford > Granby > Farmington > New Britain > New Britain > New London > New London > Groton
+  0.47 x    71 mi  Woburn > Charlestown > Boston > Boston > Boston > Boston > Boston > Cambridge > Waltham > Weston > Weston > Waltham > Billerica
+  0.32 x   433 mi  Danbury > Danbury > Ridgefield > Old Greenwich > Stamford > Stamford > Fairfield > Stratford > Stratford > New London > New London > Groton
+  0.32 x   423 mi  Bethany > Bethany > Danbury > Danbury > Ridgefield > Old Greenwich > Stamford > Stamford > Fairfield > Stratford > Stratford > Bethany > Bethany
+  0.24 x   152 mi  Fitchburg > Clinton > Westborough > Southborough > Framingham > Weston > Waltham > Cambridge > Boston > Boston > Boston > Boston > Boston > Charlestown > Woburn
+  0.24 x   174 mi  Woburn > Waltham > Weston > Framingham > Southborough > Westborough > Webster > Clinton > Fitchburg > Billerica
+  0.24 x   171 mi  Waltham > Weston > Weston > Framingham > Southborough > Westborough > Webster > Clinton > Fitchburg > Billerica
+  0.09 x   420 mi  Hartford > Farmington > Bethany > Bethany > Stratford > Stratford > Fairfield > Stamford > Old Greenwich > Stamford > Ridgefield > Danbury > Danbury
+  0.09 x   416 mi  New Britain > New Britain > Bethany > Bethany > Stratford > Stratford > Fairfield > Stamford > Old Greenwich > Stamford > Ridgefield > Danbury > Danbury
+  0.09 x   346 mi  Granby > Farmington > New Britain > New Britain > Hartford > Hartford > Granby > East Hartford > East Hartford > East Hartford > Tolland > Webster
+  0.09 x   315 mi  Webster > Tolland > East Hartford > East Hartford > East Hartford > Hartford > Hartford > New Britain > New Britain > Farmington > Granby > Tolland
+  0.09 x   415 mi  Danbury > Danbury > Ridgefield > Old Greenwich > Stamford > Stamford > Fairfield > Stratford > Stratford > Bethany > Bethany > East Hartford > East Hartford
+  0.09 x   414 mi  Danbury > Danbury > Ridgefield > Old Greenwich > Stamford > Stamford > Fairfield > Stratford > Stratford > Bethany > Bethany > Hartford > East Hartford
+  0.04 x   243 mi  Charlestown > Boston > Boston > Boston > Boston > Boston > Salem > Portland > Lawrence
+  0.04 x   189 mi  Fitchburg > Clinton > Webster > Westborough > Southborough > Framingham > Waltham > Cambridge > Boston > Boston > Boston > Boston > Charlestown
+  0.04 x    73 mi  Reading > Woburn > Charlestown > Boston > Boston > Boston > Boston > Boston > Cambridge > Waltham > Weston > Weston > Waltham > Billerica
+  0.04 x   188 mi  Fitchburg > Clinton > Webster > Westborough > Southborough > Framingham > Waltham > Cambridge > Boston > Boston > Boston > Boston > Boston
+  0.04 x   188 mi  Fitchburg > Clinton > Webster > Westborough > Southborough > Framingham > Waltham > Cambridge > Boston > Boston > Boston > Boston > Charlestown
+  0.04 x   189 mi  Charlestown > Boston > Boston > Boston > Boston > Cambridge > Waltham > Framingham > Southborough > Westborough > Webster > Clinton > Fitchburg
+  0.04 x   189 mi  Fitchburg > Clinton > Webster > Westborough > Southborough > Framingham > Waltham > Cambridge > Boston > Boston > Boston > Boston > Charlestown
+  0.04 x   188 mi  Charlestown > Boston > Boston > Boston > Boston > Cambridge > Waltham > Framingham > Southborough > Westborough > Webster > Clinton > Fitchburg
+  0.03 x   309 mi  Granby > Farmington > New Britain > New Britain > Hartford > Hartford > East Hartford > East Hartford > East Hartford > Tolland > Webster > Clinton
+  0.03 x   329 mi  Fitchburg > Webster > Tolland > East Hartford > East Hartford > East Hartford > Hartford > Hartford > New Britain > New Britain > Farmington > Granby
+  0.01 x   270 mi  Southborough > Westborough > Webster > New London > Groton > New London > Webster > Westborough > Southborough > Framingham
+  0.01 x   307 mi  Framingham > Webster > Tolland > East Hartford > East Hartford > East Hartford > Hartford > Hartford > New Britain > New Britain > Farmington > Granby
+saved 5643 routes to <scratch>/routes_Fri.json

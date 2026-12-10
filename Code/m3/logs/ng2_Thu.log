@@ -1,0 +1,66 @@
+Thu routes all: 63 orders, our plan 1402 miles; notebook = itself + 8 nearest
+  round   1: cost   1402.0  routes known 69     3.6s
+  round   2: cost   1402.0  routes known 109     7.1s
+  round   3: cost   1402.0  routes known 149    10.6s
+  round   5: cost   1402.0  routes known 229    18.0s
+  round  10: cost   1402.0  routes known 429    36.2s
+  round  15: cost   1402.0  routes known 629    54.9s
+  round  20: cost   1402.0  routes known 829    73.9s
+  round  25: cost   1402.0  routes known 1029    92.4s
+  round  30: cost   1402.0  routes known 1229   110.7s
+  round  35: cost   1402.0  routes known 1429   128.7s
+  round  40: cost   1402.0  routes known 1629   145.9s
+  round  45: cost   1402.0  routes known 1829   164.0s
+  round  50: cost   1402.0  routes known 2029   180.6s
+  round  55: cost   1402.0  routes known 2229   194.9s
+  round  60: cost   1402.0  routes known 2429   209.2s
+  round  65: cost   1402.0  routes known 2629   244.1s
+  round  70: cost   1397.6  routes known 2829   267.8s
+  round  75: cost   1360.3  routes known 3029   283.1s
+  round  80: cost   1358.2  routes known 3229   301.5s
+  round  85: cost   1347.1  routes known 3429   316.1s
+  round  90: cost   1343.0  routes known 3629   328.9s
+  round  95: cost   1333.7  routes known 3829   343.7s
+  round 100: cost   1329.5  routes known 4029   351.8s
+  round 105: cost   1323.8  routes known 4229   360.2s
+  round 110: cost   1322.3  routes known 4429   369.1s
+  round 115: cost   1319.7  routes known 4629   377.3s
+  round 120: cost   1316.8  routes known 4829   389.1s
+  round 125: cost   1315.7  routes known 5029   397.7s
+  round 130: cost   1314.5  routes known 5229   406.6s
+  round 135: cost   1314.1  routes known 5429   415.6s
+  round 140: cost   1314.1  routes known 5594   424.3s
+  round 144: cost   1314.1  scout found nothing -> floor
+FLOOR 1314.1  (our plan 1402, gap 6.7%)  144 rounds, 431.8s (2.95s per scout trip); routes with a repeat 4480 of 5664
+final mix:
+  0.57 x   267 mi  Westbrook > Portland > Portland > Portland > Manchester > Manchester > Manchester > Merrimack > Westford > Billerica
+  0.57 x   206 mi  Weymouth > North Dartmouth > Norton > Marlborough > Framingham > Weston > Weston > Weston > Waltham
+  0.43 x    92 mi  Billerica > Westford > Marlborough > Framingham > Weston > Weston > Weston > Waltham > Reading
+  0.41 x    55 mi  Reading > Winchester > Cambridge > Boston > Boston > Boston > Allston > Cambridge > Cambridge > Cambridge > Cambridge > Cambridge > Allston > Boston > Boston > Boston > Cambridge > Winchester
+  0.31 x   402 mi  Groton > Groton > New London > New Haven > Wallingford > Meriden > Hartford > Hartford > Glastonbury > New London > Groton > Groton
+  0.31 x   428 mi  Norwalk > Norwalk > New Canaan > Stamford > Ridgefield > Danbury > Danbury > Bethany > Meriden > Wallingford > Glastonbury > Hartford > Hartford
+  0.29 x   431 mi  Hanover > Hanover > Lebanon > Merrimack > Manchester > Manchester > Hanover > Hanover > Lebanon
+  0.26 x   421 mi  Danbury > Danbury > Ridgefield > Stamford > New Canaan > Norwalk > Norwalk > New Haven > Bethany > Meriden > Glastonbury > Hartford > Hartford
+  0.21 x   355 mi  Norton > North Dartmouth > New London > Groton > Groton > North Dartmouth > Norton
+  0.20 x    45 mi  Boston > Boston > Boston > Boston > Boston > Boston > Boston > Boston > Boston > Boston > Boston > Boston > Cambridge > Cambridge > Cambridge > Cambridge > Cambridge > Boston > Boston
+  0.18 x   437 mi  Groton > Groton > New London > New Haven > Bethany > Norwalk > Norwalk > New Canaan > Stamford > Ridgefield > Danbury > Danbury
+  0.14 x   404 mi  Westbrook > Portland > Portland > Portland > Manchester > Portland > Portland > Portland > Westbrook
+  0.14 x   435 mi  Hanover > Hanover > Lebanon > Manchester > Manchester > Merrimack > Hanover > Hanover > Lebanon
+  0.14 x   408 mi  Westbrook > Portland > Portland > Portland > Manchester > Manchester > Lebanon > Hanover > Hanover
+  0.13 x   417 mi  Wallingford > Meriden > Bethany > Danbury > Danbury > Ridgefield > Stamford > New Canaan > Norwalk > Norwalk > New Haven > Wallingford
+  0.13 x   429 mi  Hartford > Hartford > Glastonbury > Wallingford > New Haven > Bethany > Danbury > Danbury > Ridgefield > Stamford > New Canaan > Norwalk > Norwalk
+  0.11 x    49 mi  Cambridge > Boston > Boston > Boston > Allston > Cambridge > Cambridge > Boston > Boston > Boston > Boston > Boston > Boston > Boston > Boston > Boston > Boston > Boston > Boston
+  0.08 x    46 mi  Boston > Boston > Boston > Boston > Boston > Boston > Boston > Boston > Boston > Boston > Boston > Boston > Cambridge > Cambridge > Cambridge > Cambridge > Cambridge > Cambridge > Winchester
+  0.08 x    78 mi  Reading > Boston > Boston > Boston > Boston > Weymouth > Boston > Boston > Boston > Boston > Boston > Boston > Boston > Boston > Boston > Boston > Boston
+  0.08 x    78 mi  Reading > Boston > Boston > Boston > Weymouth > Boston > Boston > Boston > Boston > Boston > Boston > Boston > Boston > Boston > Boston > Boston > Boston
+  0.08 x    46 mi  Winchester > Cambridge > Cambridge > Cambridge > Cambridge > Cambridge > Boston > Boston > Boston > Boston > Boston > Boston > Boston > Boston > Boston > Boston > Boston > Boston > Boston
+  0.06 x    47 mi  Boston > Boston > Boston > Boston > Boston > Boston > Boston > Boston > Boston > Boston > Boston > Boston > Cambridge > Cambridge > Cambridge > Boston > Boston > Boston > Boston
+  0.05 x    50 mi  Boston > Boston > Boston > Boston > Boston > Boston > Boston > Cambridge > Cambridge > Cambridge > Cambridge > Boston > Boston > Boston > Allston > Cambridge > Cambridge > Cambridge > Cambridge
+  0.04 x   136 mi  Weymouth > Boston > Boston > Boston > Boston > Boston > Boston > Boston > Boston > Boston > Weymouth > Boston > Boston > Boston > Boston > Weymouth
+  0.04 x    75 mi  Boston > Boston > Boston > Boston > Boston > Boston > Boston > Boston > Boston > Boston > Boston > Weymouth > Boston > Boston > Boston > Boston > Boston > Boston
+  0.04 x   136 mi  Weymouth > Boston > Boston > Boston > Boston > Boston > Boston > Boston > Boston > Boston > Weymouth > Boston > Boston > Boston > Boston > Weymouth
+  0.03 x    46 mi  Winchester > Cambridge > Cambridge > Cambridge > Cambridge > Cambridge > Boston > Boston > Boston > Boston > Boston > Boston > Boston > Boston > Cambridge > Cambridge > Cambridge > Cambridge > Cambridge
+  0.02 x    50 mi  Boston > Boston > Boston > Boston > Boston > Boston > Boston > Cambridge > Cambridge > Cambridge > Cambridge > Cambridge > Allston > Boston > Boston > Boston > Boston > Boston > Boston
+  0.01 x    52 mi  Boston > Boston > Boston > Boston > Boston > Boston > Boston > Boston > Boston > Boston > Allston > Cambridge > Boston > Boston > Boston > Boston > Boston > Boston > Boston
+  0.01 x    52 mi  Boston > Boston > Boston > Boston > Boston > Boston > Boston > Boston > Boston > Boston > Allston > Cambridge > Boston > Boston > Boston > Boston > Boston > Boston > Boston
+saved 5664 routes to <scratch>/routes_Thu.json

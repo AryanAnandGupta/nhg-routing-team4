@@ -1,0 +1,27 @@
+Mon routes 3,4: 15 orders, our plan 907 miles; notebook = itself + 8 nearest
+  round   1: cost   3900.0  routes known 15     0.3s
+  round   2: cost   1378.0  routes known 35     0.8s
+  round   3: cost   1191.0  routes known 55     1.2s
+  round   5: cost   1169.0  routes known 95     1.9s
+  round  10: cost    907.0  routes known 195     3.6s
+  round  15: cost    907.0  routes known 295     6.3s
+  round  20: cost    907.0  routes known 395    10.9s
+  round  25: cost    907.0  routes known 495    16.9s
+  round  30: cost    907.0  routes known 595    21.2s
+  round  35: cost    907.0  routes known 695    24.3s
+  round  40: cost    907.0  routes known 795    27.1s
+  round  45: cost    907.0  routes known 895    29.1s
+  round  50: cost    907.0  routes known 995    31.0s
+  round  55: cost    907.0  routes known 1095    32.4s
+  round  60: cost    907.0  routes known 1195    33.9s
+  round  65: cost    907.0  routes known 1277    36.1s
+  round  70: cost    907.0  routes known 1363    37.6s
+  round  74: cost    907.0  scout found nothing -> floor
+FLOOR 907.0  (our plan 907, gap 0.0%)  74 rounds, 38.7s (0.50s per scout trip); routes with a repeat 781 of 1443
+final mix:
+  1.00 x   400 mi  Middletown > Middletown > Hamden > Wilton > Fairfield > Bethany > Farmington > Hartford > Hartford > Windsor > Windsor Locks
+  1.00 x   507 mi  Burlington > Burlington > North Berwick > Charlestown
+
+real	0m41.794s
+user	0m0.016s
+sys	0m0.031s

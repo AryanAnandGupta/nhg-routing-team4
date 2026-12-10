@@ -1,0 +1,48 @@
+# What this checks, honestly: the code installs, compiles and imports, and the one test
+# that needs no data passes. It does NOT reproduce the headline numbers: the course data
+# (deliveries.xlsx, distances.xlsx) is not public, so CI cannot run the solver.
+# To reproduce the numbers, put the data in Data/ and run `python reproduce.py` (see README).
+name: code-health
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  code-health:
+    name: Install, compile, import (no data)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install requirements
+        run: pip install -r Code/requirements.txt
+
+      - name: Compile every Python file
+        run: python -m compileall -q Code reproduce.py
+
+      - name: Import the nhg package and every module
+        working-directory: Code
+        run: python -c "import nhg, nhg.build, nhg.improve, nhg.search, nhg.solve, nhg.exact, nhg.report, nhg.days, nhg.fleet, nhg.flex, nhg.report_m2; print('nhg', nhg.__version__)"
+
+      - name: Command-line help works
+        working-directory: Code
+        run: |
+          python run.py --help > /dev/null
+          python run_m2.py --help > /dev/null
+
+      - name: Unloading-rule test (needs no data)
+        working-directory: Code
+        run: python -c "import sys; sys.path.insert(0, 'tests'); import test_rules; test_rules.test_unload_rule(); print('unloading rule: ok')"
+
+      - name: No course files in the repo
+        run: |
+          if git ls-files | grep -iE '\.(xlsx|xlsm)$'; then
+            echo "Course spreadsheets must not be committed."; exit 1
+          fi
+          echo "ok: no .xlsx or .xlsm files tracked"

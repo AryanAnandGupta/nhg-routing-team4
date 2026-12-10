@@ -1,0 +1,36 @@
+step,day,move_type,miles_change
+4,Tue,empty route,0
+5,Mon,2-opt,-1
+5,Mon,2-opt,-1
+5,Mon,2-opt,-1
+5,Mon,2-opt,-1
+5,Tue,relocate,-3
+5,Tue,2-opt,-2
+5,Tue,2-opt,-2
+5,Tue,2-opt,-2
+5,Tue,2-opt,-4
+5,Wed,2-opt,-1
+5,Wed,2-opt,-9
+5,Thu,2-opt,-1
+5,Thu,2-opt,-2
+5,Thu,2-opt,-1
+5,Thu,relocate,-11
+5,Thu,relocate,-37
+5,Thu,2-opt,-11
+5,Fri,relocate,-1
+5,Fri,relocate,-4
+5,Fri,relocate,-4
+5,Fri,relocate,-4
+5,Fri,2-opt,-2
+5,Fri,2-opt,-1
+6,Mon,swap stops,-8
+6,Tue,move 1-3 stops,-3
+6,Tue,move 1-3 stops,-8
+6,Wed,swap stops,-1
+6,Thu,swap endings,-3
+6,Thu,3-opt,-2
+6,Thu,3-opt,-1
+6,Thu,3-opt,-1
+6,Thu,swap endings,-1
+6,Fri,swap endings,-2
+6,Fri,swap stops,-4

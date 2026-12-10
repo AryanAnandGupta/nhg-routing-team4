@@ -1,0 +1,35 @@
+route,day,stops,miles,load_ft3,fill_pct,leave_dc,first_store_arrival,last_store_done,back_at_dc,back_day,store_hours_used,duty_at_last_store_h,driving_at_last_store_h,rest_on_way_home,duty_incl_drive_home_h,tightest_rule,order_ids,stops_in_order
+R01,Mon,11,271,3131,98,05:08,08:00,16:13,18:58,same day,8.22,11.09,4.03,no,13.84,van space,168 15 192 14 104 223 152 58 80 45 155,Windsor Locks > Windsor > Hartford > Farmington > Hartford > Hartford > Hartford > Hartford > Hartford > East Hartford > Manchester
+R02,Mon,9,294,1818,57,05:56,08:00,17:37,18:41,same day,9.61,11.68,6.28,no,12.76,18:00 close,67 207 237 120 76 40 217 20 201,Dayville > Groton > Groton > New London > New London > Colchester > Storrs Mansfield > Westborough > Marlborough
+R03,Mon,11,73,1738,54,07:35,08:00,15:34,15:46,same day,7.57,7.99,1.63,no,8.19,18:00 close,162 28 70 209 244 90 178 117 188 32 251,Boston > Boston > Boston > Boston > Boston > West Roxbury > Brighton > Auburndale > Weston > Weston > Billerica
+R04,Mon,7,384,1171,37,05:23,08:00,15:25,19:04,same day,7.41,10.04,5.95,no,13.69,18:00 close,180 109 128 250 85 87 241,Bolton > Middletown > Middletown > Hamden > Fairfield > Wilton > Bethany
+R05,Mon,3,166,2040,64,06:14,08:00,12:30,12:54,same day,4.5,6.27,3.75,no,6.67,van space,132 255 23,North Berwick > Charlestown > Charlestown
+R06,Mon,2,402,325,10,02:59,08:00,09:10,14:11,same day,1.16,6.19,5.03,no,11.21,driving 11 h,175 258,Burlington > Burlington
+R07,Tue,4,239,1077,34,05:08,08:00,13:38,13:38,same day,5.64,8.51,5.98,no,8.51,duty 14 h,146 22 4 7,Hanover > North Andover > North Andover > Wilmington
+R08,Tue,16,50,2867,90,07:35,08:00,17:50,18:16,same day,9.83,10.26,0.83,no,10.68,18:00 close,72 140 92 33 51 122 42 71 239 9 163 186 34 10 211 187,Boston > Boston > Boston > Boston > Boston > Boston > Boston > Cambridge > Cambridge > Cambridge > Cambridge > Cambridge > Boston > Boston > Cambridge > Cambridge
+R09,Tue,6,373,1532,48,04:44,08:00,14:38,17:49,same day,6.64,9.92,6.15,no,13.09,duty 14 h,39 52 105 74 150 57,West Hartland > Farmington > Shelton > Bethany > Middletown > Middletown
+R10,Tue,6,393,1217,38,03:30,08:00,12:17,16:56,same day,4.28,8.78,5.18,no,13.43,duty 14 h,60 224 153 18 107 125,Norwalk > Stamford > Stamford > Greenwich > Stamford > Stamford
+R11,Tue,6,395,1063,33,03:50,08:00,17:02,17:14,same day,9.03,13.21,9.68,no,13.41,duty 14 h,182 181 234 66 8 78,Rumford > Parsonsfield > Dover > Wenham > Lynn > Billerica
+R12,Tue,10,263,1900,59,05:15,08:00,15:02,17:47,same day,7.03,9.78,3.83,no,12.53,18:00 close,88 121 50 254 177 235 216 148 179 133,Manchester > Glastonbury > Glastonbury > Hartford > Hartford > Hartford > Hartford > Hartford > Enfield > Enfield
+R13,Tue,10,272,1881,59,07:48,08:00,17:28,20:32,same day,9.47,9.67,3.73,no,12.74,18:00 close,108 176 212 26 221 29 49 243 101 68,Billerica > Bedford > Weston > Wellesley Hills > Chestnut Hill > Groton > New London > New London > New London > Groton
+R14,Wed,9,42,1465,46,07:47,08:00,13:38,14:03,same day,5.63,5.86,0.63,no,6.28,18:00 close,1 37 38 173 96 240 77 206 43,Woburn > Woburn > Medford > Medford > Boston > Boston > Boston > Boston > Boston
+R15,Wed,3,30,2959,92,07:51,08:00,11:26,11:35,same day,3.43,3.58,0.6,no,3.73,van space,6 138 135,Tewksbury > Lowell > Tewksbury
+R16,Wed,6,220,3172,99,05:48,08:00,14:08,15:53,same day,6.14,8.34,3.75,no,10.09,van space,205 233 12 27 62 65,Newport > Exeter > East Providence > East Providence > Providence > Smithfield
+R17,Wed,10,308,2037,64,05:18,08:00,16:40,19:01,same day,8.67,11.37,5.35,no,13.72,18:00 close,238 35 248 123 246 115 48 167 193 106,East Hartford > Hartford > Hartford > Farmington > Farmington > Plainville > Bethany > Glastonbury > Storrs Mansfield > Storrs Mansfield
+R18,Wed,6,389,1333,42,04:24,08:00,13:08,17:47,same day,5.14,8.74,5.08,no,13.39,duty 14 h,54 261 171 257 156 53,Hamden > West Haven > Norwalk > Stamford > Stamford > Stamford
+R19,Wed,9,320,1164,36,06:56,08:00,17:50,20:00,same day,9.83,10.91,5.83,no,13.08,18:00 close,116 200 253 220 55 81 231 225 13,Marlborough > Worcester > Windsor > Windsor Locks > Windsor Locks > Springfield > Northampton > Keene > Keene
+R20,Wed,7,143,3062,96,07:14,08:00,15:23,15:50,same day,7.38,8.16,3.13,no,8.61,van space,149 260 158 91 139 24 73,Framingham > Brighton > Boston > Boston > Duxbury > Rockland > Boston
+R21,Thu,14,89,2397,75,07:51,08:00,17:49,18:16,same day,9.82,9.97,1.78,no,10.42,18:00 close,5 75 100 142 229 219 97 69 183 118 79 189 245 103,Reading > Weston > Weston > Weston > Marlborough > Framingham > Cambridge > Boston > Boston > Boston > Boston > Boston > Boston > Boston
+R22,Thu,9,269,2924,91,07:48,08:00,17:50,20:29,same day,9.84,10.04,4.08,no,12.69,18:00 close,21 113 195 199 136 56 194 218 86,Billerica > Westford > Merrimack > Manchester > Manchester > Manchester > Hanover > Hanover > Lebanon
+R23,Thu,5,240,3187,100,07:32,08:00,15:07,17:37,same day,7.12,7.59,3.5,no,10.09,van space,25 151 222 170 84,Waltham > Portland > Portland > Portland > Westbrook
+R24,Thu,15,46,2541,79,07:44,08:00,17:13,17:39,same day,9.22,9.5,0.73,no,9.92,18:00 close,196 99 124 215 190 131 210 95 46 31 202 185 141 184 159,Winchester > Cambridge > Boston > Boston > Boston > Allston > Cambridge > Cambridge > Cambridge > Cambridge > Boston > Boston > Boston > Boston > Boston
+R25,Thu,7,394,1208,38,04:41,08:00,14:14,18:38,same day,6.23,9.55,5.45,no,13.95,duty 14 h,61 63 256 197 137 147 227,Wallingford > New Haven > Norwalk > Norwalk > New Canaan > Stamford > Ridgefield
+R26,Thu,7,365,1177,37,05:14,08:00,15:31,18:26,same day,7.51,10.29,6.2,no,13.21,18:00 close,36 127 214 247 119 134 102,Hartford > Hartford > Danbury > Danbury > Bethany > Meriden > Glastonbury
+R27,Thu,6,302,1575,49,06:05,08:00,16:35,17:25,same day,8.59,10.51,6.73,no,11.34,18:00 close,259 93 160 166 154 232,North Dartmouth > Groton > Groton > New London > Norton > Weymouth
+R28,Fri,10,66,2023,63,07:48,08:00,15:14,15:28,same day,7.24,7.44,1.43,no,7.66,18:00 close,2 191 242 169 236 82 47 208 59 126,Billerica > Waltham > Cambridge > Boston > Boston > Boston > Boston > Boston > Charlestown > Woburn
+R29,Fri,1,44,3153,99,07:27,08:00,10:05,10:38,same day,2.08,2.63,0.55,no,3.18,van space,11,Weston
+R30,Fri,11,273,1713,54,07:27,08:00,17:30,20:38,same day,9.51,10.06,3.7,no,13.18,18:00 close,165 228 198 114 30 94 161 145 16 213 41,Weston > Southborough > Westborough > Tolland > East Hartford > East Hartford > East Hartford > Hartford > Hartford > Farmington > Granby
+R31,Fri,8,354,1473,46,03:51,08:00,16:40,17:26,same day,8.66,12.81,8.08,no,13.59,duty 14 h,64 226 112 164 98 111 204 249,Fairfield > Stratford > Stratford > Bethany > Bethany > New Britain > New Britain > Framingham
+R32,Fri,7,282,2023,63,07:24,08:00,17:49,18:58,same day,9.81,10.41,5.9,no,11.56,18:00 close,174 44 143 17 130 89 203,Waltham > Groton > New London > New London > Webster > Clinton > Fitchburg
+R33,Fri,6,398,1690,53,03:44,08:00,12:49,17:31,same day,4.82,9.1,5.25,no,13.8,duty 14 h,144 172 83 129 157 19,Danbury > Danbury > Ridgefield > Stamford > Old Greenwich > Stamford
+R34,Fri,4,215,1393,44,07:51,08:00,15:39,15:55,same day,7.65,7.8,5.1,no,8.07,18:00 close,230 252 110 3,Reading > Salem > Portland > Lawrence

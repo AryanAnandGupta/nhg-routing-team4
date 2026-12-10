@@ -1,0 +1,15 @@
+NHG routing engine v0.1.0
+261 orders, days Mon Tue Wed Thu Fri, truck van
+
+Step  Method                       Routes   Miles  Change  Vans at once  Overnight  Avg fill  Run time (s)
+   1  Greedy, nearest first            31   8,433                     7         12       66%          0.01
+   2  Greedy, farthest first           30   7,901    -532             7         10       68%          0.01
+   3  Savings (Clarke-Wright)          32   7,160    -741             8          8       64%          0.02
+   4  Empty small routes               31   7,160       0             7          8       66%          0.06
+   5  Move stops + 2-opt               31   7,132     -28             7          8       66%          0.09
+   6  3-opt + cross-route moves        31   7,126      -6             7          8       66%          0.79
+   7  Ruin & recreate (annealing)      29   7,053     -73             6          8       71%         19.42
+
+Best: step 7 (Ruin & recreate (annealing)): 29 routes, 7,053 miles, 6 vans at once (5 sleeper cabs), 8 overnight routes. Tightest rule (routes): 18:00 close 22, van space 6, duty 14 h 1
+A perfect stop order inside each best route would save at most 13 miles in total.
+Files written to results\sensitivity\unload_plus

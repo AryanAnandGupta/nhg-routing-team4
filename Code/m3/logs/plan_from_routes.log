@@ -1,0 +1,10 @@
+Mon: scout routes 5089, legal after repair 4466, pool 2609 | best plan 1338 in 4 routes (ours 1338 in 4) | floor 1303.8 | solved to the end: True | 3s
+Tue: scout routes 7307, legal after repair 7236, pool 4857 | best plan 1371 in 6 routes (ours 1534 in 6) | floor 1357.7 | solved to the end: True | 20s
+Wed: scout routes 4872, legal after repair 4055, pool 2227 | best plan 1193 in 6 routes (ours 1193 in 6) | floor 1093.9 | solved to the end: True | 4s
+Thu: scout routes 5664, legal after repair 5107, pool 3204 | best plan 1402 in 6 routes (ours 1402 in 6) | floor 1314.1 | solved to the end: True | 5s
+Fri: scout routes 5643, legal after repair 4990, pool 2802 | best plan 1244 in 5 routes (ours 1244 in 5) | floor 1155.8 | solved to the end: True | 5s
+WEEK: best plan from scout routes 6548 miles (ours 6711); written to <scratch>/repro_plan.csv
+
+real	0m39.073s
+user	0m0.015s
+sys	0m0.031s

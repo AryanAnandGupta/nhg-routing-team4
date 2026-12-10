@@ -1,0 +1,73 @@
+run,option,vans,straight_trucks,van_routes,st_routes,miles,avg_fill
+M2_0_fixed_days,as solved,5,3,21,11,7258,0.7921
+M2_0_fixed_days,downsize where it fits,4,4,18,14,7258,0.8475
+M2_0_store_rule,as solved,5,5,17,16,7377,0.8519
+M2_0_store_rule,downsize where it fits,5,5,16,17,7377,0.8724
+A_band10,as solved,5,4,20,13,6463,0.796
+A_band10,downsize where it fits,5,4,19,14,6463,0.8138
+A_band05,as solved,6,5,19,14,6671,0.8138
+A_band05,downsize where it fits,5,6,17,16,6671,0.8519
+A_band15,as solved,5,4,18,14,6509,0.8475
+A_band15,downsize where it fits,4,5,16,16,6509,0.889
+A_noband,as solved,5,3,19,12,6613,0.8432
+A_noband,downsize where it fits,5,4,18,13,6613,0.8632
+B_band10_seed0,as solved,5,3,21,10,6356,0.8058
+B_band10_seed0,downsize where it fits,4,4,18,13,6356,0.8632
+B_band10_seed1,as solved,6,3,20,11,6339,0.824
+B_band10_seed1,downsize where it fits,6,4,18,13,6339,0.8632
+B_band10_seed2,as solved,5,3,19,11,6261,0.8586
+B_band10_seed2,downsize where it fits,5,3,18,12,6261,0.8794
+B_bandnone_seed0,as solved,6,4,20,11,6483,0.824
+B_bandnone_seed0,downsize where it fits,6,6,18,13,6483,0.8632
+B_bandnone_seed1,as solved,5,4,19,12,6418,0.8432
+B_bandnone_seed1,downsize where it fits,5,4,18,13,6418,0.8632
+B_bandnone_seed2,as solved,6,3,19,12,6452,0.8432
+B_bandnone_seed2,downsize where it fits,5,4,18,13,6452,0.8632
+B_band20_seed0,as solved,5,4,20,11,6305,0.824
+B_band20_seed0,downsize where it fits,5,5,19,12,6305,0.8432
+B_band20_seed1,as solved,6,4,18,12,6703,0.8794
+B_band20_seed1,downsize where it fits,6,4,18,12,6703,0.8794
+B_band20_seed2,as solved,5,3,19,11,6440,0.8586
+B_band20_seed2,downsize where it fits,5,4,18,12,6440,0.8794
+B_band15_seed0,as solved,5,3,19,12,6304,0.8432
+B_band15_seed0,downsize where it fits,5,4,18,13,6304,0.8632
+B_band15_seed1,as solved,5,3,19,13,6500,0.8282
+B_band15_seed1,downsize where it fits,4,3,18,14,6500,0.8475
+B_band15_seed2,as solved,4,4,18,13,6479,0.8632
+B_band15_seed2,downsize where it fits,4,4,17,14,6479,0.8842
+B_band05_seed0,as solved,7,4,19,13,6401,0.8282
+B_band05_seed0,downsize where it fits,6,5,18,14,6401,0.8475
+B_band05_seed1,as solved,5,3,20,11,6402,0.824
+B_band05_seed1,downsize where it fits,5,3,19,12,6402,0.8432
+B_band05_seed2,as solved,6,4,18,13,6520,0.8632
+B_band05_seed2,downsize where it fits,5,4,16,15,6520,0.9062
+B_band02_seed0,as solved,5,4,18,13,6380,0.8632
+B_band02_seed0,downsize where it fits,5,4,18,13,6380,0.8632
+B_band02_seed1,as solved,6,3,19,13,6322,0.8282
+B_band02_seed1,downsize where it fits,5,4,17,15,6322,0.8678
+B_band02_seed2,as solved,5,3,20,11,6450,0.824
+B_band02_seed2,downsize where it fits,5,4,18,13,6450,0.8632
+B_band10_pen5_seed0,as solved,5,3,20,12,6522,0.8098
+B_band10_pen5_seed0,downsize where it fits,5,3,20,12,6522,0.8098
+B_band10_pen5_seed1,as solved,5,3,20,13,6477,0.796
+B_band10_pen5_seed1,downsize where it fits,4,3,19,14,6477,0.8138
+B_band10_pen5_seed2,as solved,5,3,20,11,6445,0.824
+B_band10_pen5_seed2,downsize where it fits,5,4,19,12,6445,0.8432
+B_band10_pen10_seed0,as solved,5,3,19,13,6582,0.8282
+B_band10_pen10_seed0,downsize where it fits,5,4,17,15,6582,0.8678
+B_band10_pen10_seed1,as solved,4,3,19,12,6690,0.8432
+B_band10_pen10_seed1,downsize where it fits,4,4,18,13,6690,0.8632
+B_band10_pen10_seed2,as solved,5,4,18,14,6493,0.8475
+B_band10_pen10_seed2,downsize where it fits,5,4,17,15,6493,0.8678
+B_band10_pen20_seed0,as solved,4,4,19,13,6603,0.8282
+B_band10_pen20_seed0,downsize where it fits,4,5,16,16,6603,0.889
+B_band10_pen20_seed1,as solved,5,4,19,13,6604,0.8282
+B_band10_pen20_seed1,downsize where it fits,5,5,17,15,6604,0.8678
+B_band10_pen20_seed2,as solved,5,3,20,12,6674,0.8098
+B_band10_pen20_seed2,downsize where it fits,4,4,17,15,6674,0.8678
+B_band10_pen50_seed0,as solved,6,5,19,13,7091,0.8282
+B_band10_pen50_seed0,downsize where it fits,5,5,17,15,7091,0.8678
+B_band10_pen50_seed1,as solved,5,4,19,13,7026,0.8282
+B_band10_pen50_seed1,downsize where it fits,4,5,17,15,7026,0.8678
+B_band10_pen50_seed2,as solved,5,4,19,13,6929,0.8282
+B_band10_pen50_seed2,downsize where it fits,5,4,18,14,6929,0.8475

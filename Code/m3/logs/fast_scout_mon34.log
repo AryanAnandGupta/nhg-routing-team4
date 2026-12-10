@@ -1,0 +1,18 @@
+Mon routes 3,4: 15 orders, our plan 907 miles
+  round   1: cost   3900.0  routes known 15    0.0s
+  round   2: cost   2890.0  routes known 35    0.1s
+  round   3: cost   2081.0  routes known 55    0.1s
+  round  15: cost    848.1  scout found nothing -> floor
+FLOOR 848.1  (our plan 907, gap 6.9%)  15 rounds, 0.4s; routes with a repeat 256 of 285
+first cheating route, round 1 : Hartford > Hartford > Hartford > Hartford > Hartford > Hartford > Hartford > Hartford > Hartford > Hartford > Hartford > Hartford > Hartford > Hartford > Hartford > Hartford > Hartford > Hartford > Hartford
+final mix:
+  1.00 x   507 mi  Burlington > Burlington > North Berwick > Charlestown
+  0.28 x   400 mi  Middletown > Middletown > Hamden > Bethany > Hamden > Bethany > Hamden > Middletown > Middletown > Farmington > Middletown > Middletown
+  0.14 x   321 mi  Farmington > Windsor > Windsor Locks > Windsor > Windsor Locks > Windsor > Windsor Locks > Windsor > Windsor Locks > Windsor > Windsor Locks > Windsor > Windsor Locks > Windsor > Windsor Locks
+  0.13 x   457 mi  Farmington > Bethany > Fairfield > Wilton > Fairfield > Wilton > Fairfield > Wilton > Fairfield > Wilton > Fairfield
+  0.09 x   259 mi  Farmington > Hartford > Hartford > Hartford > Hartford > Hartford > Hartford > Hartford > Hartford > Hartford > Hartford > Hartford > Hartford > Hartford > Hartford > Hartford > Hartford > Hartford
+  0.08 x   330 mi  Farmington > Bethany > Hamden > Bethany > Farmington > Hartford
+  0.07 x   439 mi  Middletown > Middletown > Bethany > Wilton > Fairfield > Wilton > Fairfield > Wilton > Bethany > Farmington
+  0.07 x   465 mi  Wilton > Fairfield > Wilton > Fairfield > Wilton > Fairfield > Wilton > Hamden > Middletown > Middletown > Farmington
+  0.02 x   258 mi  Farmington > Hartford > Hartford > Hartford > Hartford > Hartford > Hartford > Hartford > Hartford > Hartford > Hartford > Hartford > Hartford > Hartford > Hartford > Hartford > Hartford > Hartford
+  0.02 x   287 mi  Farmington > Middletown > Middletown > Farmington > Hartford

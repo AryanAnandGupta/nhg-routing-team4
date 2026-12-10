@@ -1,0 +1,64 @@
+Tue routes all: 58 orders, our plan 1534 miles; notebook = itself + 8 nearest
+  round   1: cost   1534.0  routes known 63     3.8s
+  round   2: cost   1534.0  routes known 103     7.1s
+  round   3: cost   1534.0  routes known 143    10.4s
+  round   5: cost   1534.0  routes known 223    17.5s
+  round  10: cost   1534.0  routes known 423    35.7s
+  round  15: cost   1534.0  routes known 623    52.7s
+  round  20: cost   1534.0  routes known 823    69.9s
+  round  25: cost   1534.0  routes known 1023    87.8s
+  round  30: cost   1534.0  routes known 1223   105.5s
+  round  35: cost   1534.0  routes known 1423   122.8s
+  round  40: cost   1534.0  routes known 1623   139.3s
+  round  45: cost   1534.0  routes known 1823   155.3s
+  round  50: cost   1487.7  routes known 2023   172.8s
+  round  55: cost   1467.3  routes known 2223   187.4s
+  round  60: cost   1448.0  routes known 2423   201.3s
+  round  65: cost   1427.3  routes known 2623   214.7s
+  round  70: cost   1406.2  routes known 2823   256.8s
+  round  75: cost   1398.8  routes known 3023   270.2s
+  round  80: cost   1395.5  routes known 3223   285.5s
+  round  85: cost   1389.5  routes known 3423   302.2s
+  round  90: cost   1371.4  routes known 3623   315.3s
+  round  95: cost   1371.4  routes known 3823   327.4s
+  round 100: cost   1371.3  routes known 4023   341.8s
+  round 105: cost   1371.3  routes known 4223   349.2s
+  round 110: cost   1369.5  routes known 4423   356.7s
+  round 115: cost   1365.9  routes known 4623   365.2s
+  round 120: cost   1364.2  routes known 4823   372.9s
+  round 125: cost   1363.3  routes known 5023   384.6s
+  round 130: cost   1362.4  routes known 5223   392.0s
+  round 135: cost   1362.1  routes known 5423   399.8s
+  round 140: cost   1361.4  routes known 5623   408.0s
+  round 145: cost   1360.4  routes known 5823   416.4s
+  round 150: cost   1359.5  routes known 6023   424.5s
+  round 155: cost   1359.2  routes known 6223   433.2s
+  round 160: cost   1359.0  routes known 6423   439.3s
+  round 165: cost   1358.4  routes known 6623   445.7s
+  round 170: cost   1358.0  routes known 6823   454.3s
+  round 175: cost   1357.7  routes known 7023   460.7s
+  round 180: cost   1357.7  routes known 7199   467.6s
+  round 185: cost   1357.7  routes known 7267   474.7s
+  round 186: cost   1357.7  scout found nothing -> floor
+FLOOR 1357.7  (our plan 1534, gap 13.0%)  186 rounds, 475.9s (2.51s per scout trip); routes with a repeat 5342 of 7307
+final mix:
+  1.00 x     0 mi  Wilmington
+  1.00 x   447 mi  Dover > Parsonsfield > Rumford > Hanover
+  1.00 x   324 mi  Manchester > Glastonbury > Glastonbury > Hartford > Hartford > Hartford > Hartford > Hartford > Middletown > Middletown > New London > New London > New London > Groton > Groton
+  1.00 x   456 mi  Enfield > Enfield > West Hartland > Farmington > Bethany > Shelton > Norwalk > Stamford > Stamford > Greenwich > Stamford > Stamford
+  0.50 x    87 mi  Billerica > Billerica > Bedford > Weston > Wellesley Hills > Chestnut Hill > Boston > Boston > Boston > Boston > Chestnut Hill > Wellesley Hills > Weston > Bedford > Billerica > Billerica
+  0.16 x    81 mi  North Andover > North Andover > Wenham > Lynn > Boston > Boston > Boston > Boston > Boston > Boston > Cambridge > Cambridge > Cambridge > Cambridge > Cambridge > Cambridge > Cambridge
+  0.11 x    84 mi  North Andover > North Andover > Wenham > Lynn > Boston > Cambridge > Cambridge > Cambridge > Cambridge > Boston > Boston > Cambridge > Cambridge > Cambridge > Boston > Boston > Boston
+  0.11 x    83 mi  North Andover > North Andover > Wenham > Lynn > Boston > Boston > Boston > Boston > Boston > Boston > Boston > Boston > Cambridge > Cambridge > Cambridge > Cambridge > Cambridge
+  0.11 x    88 mi  North Andover > North Andover > Wenham > Lynn > Boston > Boston > Boston > Cambridge > Cambridge > Cambridge > Boston > Boston > Cambridge > Boston > Boston > Cambridge > Cambridge
+  0.11 x    82 mi  North Andover > North Andover > Wenham > Lynn > Boston > Boston > Boston > Boston > Boston > Boston > Cambridge > Cambridge > Cambridge > Cambridge > Cambridge > Cambridge > Cambridge
+  0.11 x    88 mi  North Andover > North Andover > Wenham > Lynn > Boston > Boston > Boston > Cambridge > Cambridge > Cambridge > Boston > Boston > Cambridge > Boston > Boston > Cambridge > Cambridge
+  0.11 x    82 mi  Cambridge > Cambridge > Cambridge > Cambridge > Cambridge > Cambridge > Cambridge > Boston > Boston > Boston > Boston > Boston > Boston > Lynn > Wenham > North Andover > North Andover
+  0.05 x    88 mi  North Andover > North Andover > Wenham > Lynn > Boston > Boston > Boston > Cambridge > Cambridge > Cambridge > Boston > Boston > Cambridge > Boston > Boston > Cambridge > Cambridge
+  0.05 x    53 mi  Cambridge > Cambridge > Boston > Boston > Cambridge > Cambridge > Cambridge > Cambridge > Boston > Boston > Boston > Boston > Boston > Boston > Cambridge > Cambridge > Cambridge > Cambridge > Cambridge
+  0.05 x    85 mi  Cambridge > Cambridge > Boston > Boston > Cambridge > Cambridge > Cambridge > Boston > Boston > Boston > Boston > Boston > Boston > Lynn > Wenham > North Andover > North Andover
+  0.03 x    85 mi  North Andover > North Andover > Wenham > Lynn > Boston > Boston > Boston > Boston > Boston > Boston > Cambridge > Cambridge > Cambridge > Boston > Boston > Cambridge > Cambridge
+  0.03 x    88 mi  North Andover > North Andover > Wenham > Lynn > Boston > Boston > Cambridge > Cambridge > Cambridge > Cambridge > Boston > Boston > Cambridge > Boston > Boston > Cambridge > Cambridge
+  0.03 x    88 mi  North Andover > North Andover > Wenham > Lynn > Boston > Boston > Cambridge > Cambridge > Cambridge > Cambridge > Boston > Boston > Cambridge > Boston > Boston > Cambridge > Cambridge
+  0.03 x    85 mi  Cambridge > Cambridge > Cambridge > Cambridge > Cambridge > Cambridge > Boston > Boston > Cambridge > Cambridge > Cambridge > Boston > Boston > Lynn > Wenham > North Andover > North Andover
+saved 7307 routes to <scratch>/routes_Tue.json

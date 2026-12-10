@@ -1,0 +1,8 @@
+step,method,starts_from,routes,routes_mon,routes_tue,routes_wed,routes_thu,routes_fri,miles,miles_change_vs_previous_step,vans_at_once,sleeper_cabs_at_once,overnight_routes,avg_fill_pct,runtime_s,what_it_does
+1,"Greedy, nearest first",scratch,37,6,8,7,9,7,10281,,9,0,0,55.3,0.01,"start each route at the closest open order, then add the closest order that still fits"
+2,"Greedy, farthest first",scratch,35,6,7,7,8,7,9221,-1060,8,0,0,58.4,0.01,"start each route at the farthest open order, then add the closest order that still fits"
+3,Savings (Clarke-Wright),scratch,35,6,8,7,7,7,8504,-717,8,0,0,58.4,0.03,"one round trip per order, then join routes in order of miles saved"
+4,Empty small routes,step 3,34,6,7,7,7,7,8504,0,7,0,0,60.1,0.05,move all stops of a route into other routes if that costs at most 50 extra miles
+5,Move stops + 2-opt,step 4,34,6,7,7,7,7,8398,-106,7,0,0,60.1,0.13,"move single stops between routes, fix each route's order (2-opt), empty routes again, repeat"
+6,3-opt + cross-route moves,step 5,34,6,7,7,7,7,8364,-34,7,0,0,60.1,1.17,"3-opt inside routes; move 1-3 stops, swap stops and swap route endings between routes (move 1-3 stops -11 mi, swap stops -13 mi, swap endings -6 mi)"
+7,Ruin & recreate (annealing),step 6,33,5,7,7,7,7,8298,-66,7,0,0,62.0,19.89,"tear out nearby stops and put them back, 1000 rounds x 5 seeds per day, polish, keep the best"

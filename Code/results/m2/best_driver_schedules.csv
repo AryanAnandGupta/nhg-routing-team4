@@ -1,0 +1,329 @@
+route,day,vehicle,event,stop_no,order_id,city,arrive,depart,leg_miles,driving_so_far_h,duty_so_far_h
+R01,Mon,van,leave DC,0,0,Wilmington,,05:32,0,0.0,0.0
+R01,Mon,van,store,1,110,Portland,08:00,08:30,99,2.48,2.98
+R01,Mon,van,store,2,84,Westbrook,08:41,09:11,7,2.65,3.65
+R01,Mon,van,store,3,181,Parsonsfield,10:08,10:38,38,3.6,5.1
+R01,Mon,van,store,4,146,Hanover,13:00,13:30,95,5.97,7.97
+R01,Mon,van,store,5,86,Lebanon,13:53,14:23,15,6.35,8.85
+R01,Mon,van,store,6,175,Burlington,16:54,17:24,101,8.88,11.88
+R01,Mon,van,store,7,258,Burlington,17:24,17:54,0,8.88,12.38
+R01,Mon,van,rest,,,on the road home,19:32,05:32,65.0,10.5,14.0
+R01,Mon,van,back at DC,8,0,Wilmington,08:56,,136.0,3.4,3.4
+R02,Mon,straight_truck,leave DC,0,0,Wilmington,,07:35,0,0.0,0.0
+R02,Mon,straight_truck,store,1,162,Boston,08:00,08:30,17,0.42,0.93
+R02,Mon,straight_truck,store,2,184,Boston,08:32,09:02,1,0.45,1.45
+R02,Mon,straight_truck,store,3,159,Boston,09:02,09:32,0,0.45,1.95
+R02,Mon,straight_truck,store,4,73,Boston,09:33,10:03,1,0.48,2.48
+R02,Mon,straight_truck,store,5,223,Hartford,12:33,13:03,100,2.98,5.47
+R02,Mon,straight_truck,store,6,58,Hartford,13:03,13:33,0,2.98,5.97
+R02,Mon,straight_truck,store,7,152,Hartford,13:33,14:03,0,2.98,6.47
+R02,Mon,straight_truck,store,8,235,Hartford,14:05,14:35,1,3.0,7.0
+R02,Mon,straight_truck,store,9,198,Westborough,16:21,16:51,71,4.78,9.28
+R02,Mon,straight_truck,store,10,149,Framingham,17:09,17:39,12,5.08,10.08
+R02,Mon,straight_truck,back at DC,11,0,Wilmington,18:26,,31,5.85,10.85
+R03,Mon,van,leave DC,0,0,Wilmington,,07:36,0,0.0,0.0
+R03,Mon,van,store,1,23,Charlestown,08:00,08:50,16,0.4,1.24
+R03,Mon,van,store,2,237,Groton,11:29,11:59,106,3.05,4.39
+R03,Mon,van,store,3,207,Groton,11:59,12:29,0,3.05,4.89
+R03,Mon,van,store,4,120,New London,12:37,13:07,5,3.17,5.51
+R03,Mon,van,store,5,76,New London,13:07,13:37,0,3.17,6.01
+R03,Mon,van,store,6,108,Billerica,16:32,17:02,117,6.1,9.44
+R03,Mon,van,store,7,78,Billerica,17:02,17:32,0,6.1,9.94
+R03,Mon,van,back at DC,8,0,Wilmington,17:44,,8,6.3,10.14
+R04,Mon,straight_truck,leave DC,0,0,Wilmington,,07:36,0,0.0,0.0
+R04,Mon,straight_truck,store,1,255,Charlestown,08:00,08:30,16,0.4,0.9
+R04,Mon,straight_truck,store,2,183,Boston,08:36,09:06,4,0.5,1.5
+R04,Mon,straight_truck,store,3,169,Boston,09:08,09:38,1,0.53,2.02
+R04,Mon,straight_truck,store,4,118,Boston,09:39,10:09,1,0.55,2.55
+R04,Mon,straight_truck,store,5,69,Boston,10:09,10:39,0,0.55,3.05
+R04,Mon,straight_truck,store,6,215,Boston,10:47,11:17,5,0.68,3.67
+R04,Mon,straight_truck,store,7,190,Boston,11:17,11:47,0,0.68,4.17
+R04,Mon,straight_truck,store,8,124,Boston,11:47,12:17,0,0.68,4.67
+R04,Mon,straight_truck,store,9,242,Cambridge,12:23,12:53,4,0.78,5.27
+R04,Mon,straight_truck,back at DC,10,0,Wilmington,13:18,,17,1.2,5.7
+R05,Mon,van,leave DC,0,0,Wilmington,,05:38,0,0.0,0.0
+R05,Mon,van,store,1,114,Tolland,08:00,08:30,95,2.38,2.88
+R05,Mon,van,store,2,88,Manchester,09:00,09:30,20,2.88,3.88
+R05,Mon,van,store,3,167,Glastonbury,09:38,10:08,5,3.0,4.5
+R05,Mon,van,store,4,128,Middletown,10:38,11:08,20,3.5,5.5
+R05,Mon,van,store,5,109,Middletown,11:08,11:38,0,3.5,6.0
+R05,Mon,van,store,6,61,Wallingford,11:56,12:26,12,3.8,6.8
+R05,Mon,van,store,7,54,Hamden,12:42,13:12,11,4.08,7.58
+R05,Mon,van,store,8,241,Bethany,13:33,14:03,14,4.42,8.43
+R05,Mon,van,store,9,134,Meriden,14:27,14:57,16,4.83,9.33
+R05,Mon,van,store,10,111,New Britain,15:12,15:42,10,5.08,10.08
+R05,Mon,van,store,11,14,Farmington,15:56,16:40,9,5.3,11.04
+R05,Mon,van,rest,,,on the road home,19:38,05:38,118.4,8.26,14.0
+R05,Mon,van,back at DC,12,0,Wilmington,05:41,,2.6,0.06,0.06
+R06,Mon,van,leave DC,0,0,Wilmington,,07:51,0,0.0,0.0
+R06,Mon,van,store,1,135,Tewksbury,08:00,08:30,6,0.15,0.65
+R06,Mon,van,store,2,6,Tewksbury,08:30,09:51,0,0.15,2.0
+R06,Mon,van,back at DC,3,0,Wilmington,10:00,,6,0.3,2.15
+R07,Tue,van,leave DC,0,0,Wilmington,,03:50,0,0.0,0.0
+R07,Tue,van,store,1,182,Rumford,08:00,08:30,167,4.17,4.67
+R07,Tue,van,store,2,170,Portland,10:18,10:48,72,5.97,6.97
+R07,Tue,van,store,3,151,Portland,10:48,11:18,0,5.97,7.47
+R07,Tue,van,store,4,222,Portland,11:18,11:48,0,5.97,7.97
+R07,Tue,van,store,5,132,North Berwick,12:51,13:21,42,7.02,9.53
+R07,Tue,van,store,6,234,Dover,13:45,14:15,16,7.42,10.43
+R07,Tue,van,store,7,3,Lawrence,15:29,15:59,49,8.65,12.15
+R07,Tue,van,store,8,4,North Andover,16:08,16:38,6,8.8,12.8
+R07,Tue,van,store,9,22,North Andover,16:38,17:08,0,8.8,13.3
+R07,Tue,van,back at DC,10,0,Wilmington,17:24,,11,9.08,13.58
+R08,Tue,straight_truck,leave DC,0,0,Wilmington,,07:44,0,0.0,0.0
+R08,Tue,straight_truck,store,1,196,Winchester,08:00,08:30,11,0.28,0.78
+R08,Tue,straight_truck,store,2,9,Cambridge,08:41,09:11,7,0.45,1.45
+R08,Tue,straight_truck,store,3,131,Allston,09:12,09:42,1,0.48,1.97
+R08,Tue,straight_truck,store,4,260,Brighton,09:47,10:17,3,0.55,2.55
+R08,Tue,straight_truck,store,5,75,Weston,10:33,11:03,11,0.83,3.32
+R08,Tue,straight_truck,store,6,142,Weston,11:03,11:33,0,0.83,3.82
+R08,Tue,straight_truck,store,7,100,Weston,11:33,12:03,0,0.83,4.32
+R08,Tue,straight_truck,back at DC,8,0,Wilmington,12:36,,22,1.38,4.87
+R09,Tue,van,leave DC,0,0,Wilmington,,04:44,0,0.0,0.0
+R09,Tue,van,store,1,39,West Hartland,08:00,08:30,131,3.27,3.77
+R09,Tue,van,store,2,214,Danbury,10:11,10:41,67,4.95,5.95
+R09,Tue,van,store,3,247,Danbury,10:41,11:11,0,4.95,6.45
+R09,Tue,van,store,4,156,Stamford,11:42,12:12,21,5.48,7.48
+R09,Tue,van,store,5,107,Stamford,12:15,12:45,2,5.53,8.03
+R09,Tue,van,store,6,125,Stamford,12:45,13:15,0,5.53,8.53
+R09,Tue,van,store,7,19,Stamford,13:27,13:57,8,5.73,9.22
+R09,Tue,van,store,8,74,Bethany,15:06,15:36,46,6.88,10.88
+R09,Tue,van,store,9,16,Hartford,16:29,16:59,35,7.75,12.25
+R09,Tue,van,store,10,254,Hartford,17:00,17:30,1,7.78,12.78
+R09,Tue,van,rest,,,on the road home,18:44,04:44,49.0,9.0,14.0
+R09,Tue,van,back at DC,11,0,Wilmington,06:17,,62.0,1.55,1.55
+R10,Tue,van,leave DC,0,0,Wilmington,,07:51,0,0.0,0.0
+R10,Tue,van,store,1,230,Reading,08:00,08:30,6,0.15,0.65
+R10,Tue,van,store,2,126,Woburn,08:38,09:08,5,0.28,1.27
+R10,Tue,van,store,3,25,Waltham,09:27,10:45,13,0.6,2.91
+R10,Tue,van,store,4,251,Billerica,11:06,11:36,14,0.95,3.76
+R10,Tue,van,back at DC,5,0,Wilmington,11:48,,8,1.15,3.96
+R11,Tue,van,leave DC,0,0,Wilmington,,05:39,0,0.0,0.0
+R11,Tue,van,store,1,217,Storrs Mansfield,08:00,08:30,94,2.35,2.85
+R11,Tue,van,store,2,121,Glastonbury,09:03,09:33,22,2.9,3.9
+R11,Tue,van,store,3,50,Glastonbury,09:33,10:03,0,2.9,4.4
+R11,Tue,van,store,4,150,Middletown,10:33,11:03,20,3.4,5.4
+R11,Tue,van,store,5,57,Middletown,11:03,11:33,0,3.4,5.9
+R11,Tue,van,store,6,166,New London,12:32,13:02,39,4.38,7.38
+R11,Tue,van,store,7,68,Groton,13:12,13:42,7,4.55,8.05
+R11,Tue,van,store,8,93,Groton,13:51,14:21,6,4.7,8.7
+R11,Tue,van,store,9,160,Groton,14:21,14:51,0,4.7,9.2
+R11,Tue,van,store,10,62,Providence,16:11,16:41,53,6.03,11.03
+R11,Tue,van,store,11,154,Norton,17:11,17:41,20,6.53,12.03
+R11,Tue,van,back at DC,12,0,Wilmington,19:05,,56,7.93,13.43
+R12,Tue,straight_truck,leave DC,0,0,Wilmington,,07:30,0,0.0,0.0
+R12,Tue,straight_truck,store,1,158,Boston,08:00,08:30,20,0.5,1.0
+R12,Tue,straight_truck,store,2,91,Boston,08:30,09:00,0,0.5,1.5
+R12,Tue,straight_truck,store,3,186,Cambridge,09:03,09:33,2,0.55,2.05
+R12,Tue,straight_truck,store,4,163,Cambridge,09:33,10:03,0,0.55,2.55
+R12,Tue,straight_truck,store,5,211,Cambridge,10:06,10:36,2,0.6,3.1
+R12,Tue,straight_truck,store,6,187,Cambridge,10:36,11:06,0,0.6,3.6
+R12,Tue,straight_truck,store,7,173,Medford,11:14,11:44,5,0.73,4.22
+R12,Tue,straight_truck,store,8,38,Medford,11:44,12:14,0,0.73,4.72
+R12,Tue,straight_truck,back at DC,9,0,Wilmington,12:32,,12,1.03,5.02
+R13,Wed,straight_truck,leave DC,0,0,Wilmington,,05:12,0,0.0,0.0
+R13,Wed,straight_truck,store,1,248,Hartford,08:00,08:30,112,2.8,3.3
+R13,Wed,straight_truck,store,2,253,Windsor,08:47,09:17,11,3.07,4.07
+R13,Wed,straight_truck,store,3,55,Windsor Locks,09:24,09:54,5,3.2,4.7
+R13,Wed,straight_truck,store,4,220,Windsor Locks,09:54,10:24,0,3.2,5.2
+R13,Wed,straight_truck,store,5,133,Enfield,10:39,11:09,10,3.45,5.95
+R13,Wed,straight_truck,store,6,179,Enfield,11:09,11:39,0,3.45,6.45
+R13,Wed,straight_truck,store,7,81,Springfield,11:54,12:24,10,3.7,7.2
+R13,Wed,straight_truck,store,8,231,Northampton,12:53,13:23,19,4.17,8.17
+R13,Wed,straight_truck,store,9,225,Keene,14:54,15:24,61,5.7,10.2
+R13,Wed,straight_truck,store,10,13,Keene,15:24,15:54,0,5.7,10.7
+R13,Wed,straight_truck,back at DC,11,0,Wilmington,18:05,,87,7.87,12.88
+R14,Wed,van,leave DC,0,0,Wilmington,,06:45,0,0.0,0.0
+R14,Wed,van,store,1,139,Duxbury,08:00,08:30,50,1.25,1.75
+R14,Wed,van,store,2,259,North Dartmouth,09:35,10:05,43,2.33,3.33
+R14,Wed,van,store,3,12,East Providence,10:42,11:12,25,2.95,4.45
+R14,Wed,van,store,4,27,East Providence,11:12,12:00,0,2.95,5.25
+R14,Wed,van,store,5,65,Smithfield,12:19,12:49,13,3.28,6.07
+R14,Wed,van,store,6,201,Marlborough,13:46,14:16,38,4.23,7.52
+R14,Wed,van,store,7,219,Framingham,14:25,14:55,6,4.38,8.17
+R14,Wed,van,back at DC,8,0,Wilmington,15:42,,31,5.15,8.95
+R15,Wed,van,leave DC,0,0,Wilmington,,06:15,0,0.0,0.0
+R15,Wed,van,store,1,130,Webster,08:00,08:30,70,1.75,2.25
+R15,Wed,van,store,2,67,Dayville,08:57,09:27,18,2.2,3.2
+R15,Wed,van,store,3,193,Storrs Mansfield,10:06,10:36,26,2.85,4.35
+R15,Wed,van,store,4,106,Storrs Mansfield,10:36,11:06,0,2.85,4.85
+R15,Wed,van,store,5,40,Colchester,11:45,12:15,26,3.5,6.0
+R15,Wed,van,store,6,243,New London,12:51,13:21,24,4.1,7.1
+R15,Wed,van,store,7,101,New London,13:21,13:51,0,4.1,7.6
+R15,Wed,van,store,8,49,New London,13:51,14:21,0,4.1,8.1
+R15,Wed,van,store,9,29,Groton,14:29,14:59,5,4.22,8.72
+R15,Wed,van,store,10,233,Exeter,15:44,16:14,30,4.97,9.97
+R15,Wed,van,store,11,205,Newport,16:45,17:15,21,5.5,11.0
+R15,Wed,van,back at DC,12,0,Wilmington,19:27,,88,7.7,13.2
+R16,Wed,van,leave DC,0,0,Wilmington,,05:18,0,0.0,0.0
+R16,Wed,van,store,1,238,East Hartford,08:00,08:30,108,2.7,3.2
+R16,Wed,van,store,2,145,Hartford,08:35,09:05,3,2.78,3.78
+R16,Wed,van,store,3,216,Hartford,09:06,09:36,1,2.8,4.3
+R16,Wed,van,store,4,246,Farmington,09:51,10:21,10,3.05,5.05
+R16,Wed,van,store,5,123,Farmington,10:21,10:51,0,3.05,5.55
+R16,Wed,van,store,6,48,Bethany,11:36,12:06,30,3.8,6.8
+R16,Wed,van,store,7,64,Fairfield,12:48,13:18,28,4.5,8.0
+R16,Wed,van,store,8,256,Norwalk,13:38,14:08,13,4.83,8.82
+R16,Wed,van,store,9,257,Stamford,14:23,14:53,10,5.08,9.57
+R16,Wed,van,store,10,157,Old Greenwich,14:57,15:27,3,5.15,10.15
+R16,Wed,van,store,11,18,Greenwich,15:36,16:06,6,5.3,10.8
+R16,Wed,van,store,12,53,Stamford,16:21,16:51,10,5.55,11.55
+R16,Wed,van,store,13,227,Ridgefield,17:14,17:44,15,5.93,12.42
+R16,Wed,van,rest,,,on the road home,19:18,05:18,63.0,7.5,14.0
+R16,Wed,van,back at DC,14,0,Wilmington,08:08,,113.0,2.82,2.82
+R17,Wed,straight_truck,leave DC,0,0,Wilmington,,07:35,0,0.0,0.0
+R17,Wed,straight_truck,store,1,28,Boston,08:00,08:30,17,0.42,0.93
+R17,Wed,straight_truck,store,2,70,Boston,08:30,09:00,0,0.42,1.43
+R17,Wed,straight_truck,store,3,140,Boston,09:02,09:32,1,0.45,1.95
+R17,Wed,straight_truck,store,4,72,Boston,09:32,10:02,0,0.45,2.45
+R17,Wed,straight_truck,store,5,245,Boston,10:05,10:35,2,0.5,3.0
+R17,Wed,straight_truck,store,6,236,Boston,10:38,11:08,2,0.55,3.55
+R17,Wed,straight_truck,store,7,239,Cambridge,11:12,11:42,3,0.62,4.12
+R17,Wed,straight_truck,store,8,71,Cambridge,11:42,12:12,0,0.62,4.62
+R17,Wed,straight_truck,back at DC,9,0,Wilmington,12:39,,18,1.07,5.08
+R18,Wed,straight_truck,leave DC,0,0,Wilmington,,07:33,0,0.0,0.0
+R18,Wed,straight_truck,store,1,103,Boston,08:00,08:30,18,0.45,0.95
+R18,Wed,straight_truck,store,2,189,Boston,08:30,09:00,0,0.45,1.45
+R18,Wed,straight_truck,store,3,10,Boston,09:06,09:36,4,0.55,2.05
+R18,Wed,straight_truck,store,4,34,Boston,09:36,10:06,0,0.55,2.55
+R18,Wed,straight_truck,store,5,99,Cambridge,10:12,10:42,4,0.65,3.15
+R18,Wed,straight_truck,store,6,174,Waltham,10:54,11:24,8,0.85,3.85
+R18,Wed,straight_truck,store,7,188,Weston,11:30,12:00,4,0.95,4.45
+R18,Wed,straight_truck,store,8,32,Weston,12:00,12:30,0,0.95,4.95
+R18,Wed,straight_truck,back at DC,9,0,Wilmington,13:03,,22,1.5,5.5
+R19,Wed,van,leave DC,0,0,Wilmington,,07:11,0,0.0,0.0
+R19,Wed,van,store,1,232,Weymouth,08:00,08:30,33,0.82,1.32
+R19,Wed,van,store,2,24,Rockland,08:42,09:44,8,1.02,2.56
+R19,Wed,van,store,3,141,Boston,10:16,10:46,21,1.55,3.59
+R19,Wed,van,store,4,185,Boston,10:46,11:16,0,1.55,4.09
+R19,Wed,van,back at DC,5,0,Wilmington,11:43,,18,2.0,4.54
+R20,Thu,van,leave DC,0,0,Wilmington,,05:18,0,0.0,0.0
+R20,Thu,van,store,1,45,East Hartford,08:00,08:30,108,2.7,3.2
+R20,Thu,van,store,2,52,Farmington,08:51,09:21,14,3.05,4.05
+R20,Thu,van,store,3,119,Bethany,10:06,10:36,30,3.8,5.3
+R20,Thu,van,store,4,105,Shelton,11:02,11:32,17,4.23,6.23
+R20,Thu,van,store,5,112,Stratford,11:48,12:18,11,4.5,7.0
+R20,Thu,van,store,6,226,Stratford,12:18,12:48,0,4.5,7.5
+R20,Thu,van,store,7,171,Norwalk,13:17,13:47,19,4.98,8.48
+R20,Thu,van,store,8,224,Stamford,14:02,14:32,10,5.23,9.23
+R20,Thu,van,store,9,153,Stamford,14:32,15:02,0,5.23,9.73
+R20,Thu,van,store,10,129,Stamford,15:03,15:33,1,5.25,10.25
+R20,Thu,van,store,11,147,Stamford,15:44,16:14,7,5.43,10.93
+R20,Thu,van,store,12,137,New Canaan,16:27,16:57,9,5.65,11.65
+R20,Thu,van,store,13,85,Fairfield,17:23,17:53,17,6.08,12.58
+R20,Thu,van,rest,,,on the road home,19:18,05:18,57.0,7.5,14.0
+R20,Thu,van,back at DC,14,0,Wilmington,08:02,,109.0,2.73,2.73
+R21,Thu,straight_truck,leave DC,0,0,Wilmington,,07:27,0,0.0,0.0
+R21,Thu,straight_truck,store,1,212,Weston,08:00,08:30,22,0.55,1.05
+R21,Thu,straight_truck,store,2,250,Hamden,11:38,12:08,125,3.67,4.67
+R21,Thu,straight_truck,store,3,63,New Haven,12:14,12:44,4,3.77,5.27
+R21,Thu,straight_truck,store,4,36,Hartford,13:44,14:14,40,4.78,6.77
+R21,Thu,straight_truck,store,5,80,Hartford,14:15,14:45,1,4.8,7.3
+R21,Thu,straight_truck,store,6,177,Hartford,14:48,15:18,2,4.85,7.85
+R21,Thu,straight_truck,store,7,104,Hartford,15:23,15:53,3,4.93,8.43
+R21,Thu,straight_truck,store,8,148,Hartford,15:54,16:24,1,4.95,8.95
+R21,Thu,straight_truck,back at DC,9,0,Wilmington,19:12,,112,7.75,11.75
+R22,Thu,van,leave DC,0,0,Wilmington,,08:00,0,0.0,0.0
+R22,Thu,van,store,1,7,Wilmington,08:00,08:30,0,0.0,0.5
+R22,Thu,van,store,2,176,Bedford,08:51,09:21,14,0.35,1.35
+R22,Thu,van,store,3,229,Marlborough,09:57,10:27,24,0.95,2.45
+R22,Thu,van,store,4,249,Framingham,10:36,11:06,6,1.1,3.1
+R22,Thu,van,store,5,26,Wellesley Hills,11:23,11:53,11,1.38,3.88
+R22,Thu,van,store,6,221,Chestnut Hill,12:03,12:33,7,1.55,4.55
+R22,Thu,van,store,7,178,Brighton,12:38,13:08,3,1.62,5.12
+R22,Thu,van,store,8,210,Cambridge,13:12,13:42,3,1.7,5.7
+R22,Thu,van,store,9,59,Charlestown,13:47,14:17,3,1.77,6.28
+R22,Thu,van,store,10,8,Lynn,14:33,15:03,11,2.05,7.05
+R22,Thu,van,store,11,252,Salem,15:14,15:44,7,2.22,7.73
+R22,Thu,van,store,12,66,Wenham,15:56,16:26,8,2.42,8.43
+R22,Thu,van,store,13,5,Reading,16:53,17:23,18,2.88,9.38
+R22,Thu,van,back at DC,14,0,Wilmington,17:32,,6,3.02,9.53
+R23,Thu,straight_truck,leave DC,0,0,Wilmington,,07:35,0,0.0,0.0
+R23,Thu,straight_truck,store,1,240,Boston,08:00,08:30,17,0.42,0.93
+R23,Thu,straight_truck,store,2,96,Boston,08:30,09:00,0,0.42,1.43
+R23,Thu,straight_truck,store,3,77,Boston,09:03,09:33,2,0.47,1.98
+R23,Thu,straight_truck,store,4,82,Boston,09:38,10:08,3,0.55,2.55
+R23,Thu,straight_truck,store,5,42,Boston,10:09,10:39,1,0.57,3.08
+R23,Thu,straight_truck,store,6,97,Cambridge,10:42,11:12,2,0.62,3.62
+R23,Thu,straight_truck,store,7,95,Cambridge,11:14,11:44,1,0.65,4.15
+R23,Thu,straight_truck,store,8,46,Cambridge,11:44,12:14,0,0.65,4.65
+R23,Thu,straight_truck,store,9,31,Cambridge,12:14,12:44,0,0.65,5.15
+R23,Thu,straight_truck,back at DC,10,0,Wilmington,13:11,,18,1.1,5.6
+R24,Thu,van,leave DC,0,0,Wilmington,,07:48,0,0.0,0.0
+R24,Thu,van,store,1,21,Billerica,08:00,08:42,8,0.2,0.9
+R24,Thu,van,store,2,138,Lowell,08:58,09:28,11,0.48,1.67
+R24,Thu,van,store,3,195,Merrimack,09:57,10:27,19,0.95,2.65
+R24,Thu,van,store,4,199,Manchester,10:45,11:15,12,1.25,3.45
+R24,Thu,van,store,5,56,Manchester,11:19,11:49,3,1.32,4.02
+R24,Thu,van,store,6,194,Hanover,13:51,14:21,81,3.35,6.55
+R24,Thu,van,store,7,218,Hanover,14:21,14:51,0,3.35,7.05
+R24,Thu,van,store,8,136,Manchester,16:57,17:27,84,5.45,9.65
+R24,Thu,van,back at DC,9,0,Wilmington,18:21,,36,6.35,10.55
+R25,Thu,straight_truck,leave DC,0,0,Wilmington,,07:35,0,0.0,0.0
+R25,Thu,straight_truck,store,1,206,Boston,08:00,08:30,17,0.42,0.93
+R25,Thu,straight_truck,store,2,43,Boston,08:30,09:00,0,0.42,1.43
+R25,Thu,straight_truck,store,3,47,Boston,09:02,09:32,1,0.45,1.95
+R25,Thu,straight_truck,store,4,202,Boston,09:33,10:03,1,0.48,2.47
+R25,Thu,straight_truck,store,5,51,Boston,10:05,10:35,1,0.5,3.0
+R25,Thu,straight_truck,store,6,122,Boston,10:35,11:05,0,0.5,3.5
+R25,Thu,straight_truck,store,7,33,Boston,11:05,11:35,0,0.5,4.0
+R25,Thu,straight_truck,back at DC,8,0,Wilmington,12:02,,18,0.95,4.45
+R26,Fri,van,leave DC,0,0,Wilmington,,04:59,0,0.0,0.0
+R26,Fri,van,store,1,44,Groton,08:00,08:30,121,3.02,3.52
+R26,Fri,van,store,2,17,New London,08:38,09:08,5,3.15,4.15
+R26,Fri,van,store,3,143,New London,09:08,09:38,0,3.15,4.65
+R26,Fri,van,store,4,180,Bolton,10:30,11:00,35,4.03,6.03
+R26,Fri,van,store,5,155,Manchester,11:09,11:39,6,4.18,6.68
+R26,Fri,van,store,6,102,Glastonbury,11:47,12:17,5,4.3,7.3
+R26,Fri,van,store,7,94,East Hartford,12:30,13:00,9,4.53,8.03
+R26,Fri,van,store,8,30,East Hartford,13:00,13:30,0,4.53,8.53
+R26,Fri,van,store,9,161,East Hartford,13:30,14:00,0,4.53,9.03
+R26,Fri,van,store,10,192,Hartford,14:05,14:35,3,4.6,9.6
+R26,Fri,van,store,11,35,Hartford,14:36,15:06,1,4.63,10.12
+R26,Fri,van,store,12,127,Hartford,15:08,15:38,1,4.65,10.65
+R26,Fri,van,store,13,41,Granby,16:00,16:30,15,5.03,11.53
+R26,Fri,van,store,14,15,Windsor,16:45,17:15,10,5.28,12.28
+R26,Fri,van,store,15,168,Windsor Locks,17:23,17:53,5,5.4,12.9
+R26,Fri,van,rest,,,on the road home,18:59,04:59,44.0,6.5,14.0
+R26,Fri,van,back at DC,16,0,Wilmington,06:45,,71.0,1.78,1.78
+R27,Fri,van,leave DC,0,0,Wilmington,,04:59,0,0.0,0.0
+R27,Fri,van,store,1,213,Farmington,08:00,08:30,121,3.02,3.52
+R27,Fri,van,store,2,115,Plainville,08:38,09:08,5,3.15,4.15
+R27,Fri,van,store,3,164,Bethany,09:44,10:14,24,3.75,5.25
+R27,Fri,van,store,4,98,Bethany,10:14,10:44,0,3.75,5.75
+R27,Fri,van,store,5,261,West Haven,11:03,11:33,13,4.08,6.58
+R27,Fri,van,store,6,60,Norwalk,12:20,12:50,31,4.85,7.85
+R27,Fri,van,store,7,197,Norwalk,12:56,13:26,4,4.95,8.45
+R27,Fri,van,store,8,87,Wilton,13:36,14:06,7,5.12,9.12
+R27,Fri,van,store,9,83,Ridgefield,14:20,14:50,9,5.35,9.85
+R27,Fri,van,store,10,172,Danbury,15:00,15:30,7,5.52,10.53
+R27,Fri,van,store,11,144,Danbury,15:35,16:05,3,5.6,11.1
+R27,Fri,van,store,12,204,New Britain,17:23,17:53,52,6.9,12.9
+R27,Fri,van,rest,,,on the road home,18:59,04:59,44.0,8.0,14.0
+R27,Fri,van,back at DC,13,0,Wilmington,06:53,,76.0,1.9,1.9
+R28,Fri,van,leave DC,0,0,Wilmington,,07:47,0,0.0,0.0
+R28,Fri,van,store,1,37,Woburn,08:00,08:30,9,0.23,0.72
+R28,Fri,van,store,2,1,Woburn,08:30,09:00,0,0.23,1.23
+R28,Fri,van,store,3,191,Waltham,09:20,09:50,13,0.55,2.05
+R28,Fri,van,store,4,116,Marlborough,10:15,10:45,17,0.98,2.97
+R28,Fri,van,store,5,228,Southborough,10:50,11:20,3,1.05,3.55
+R28,Fri,van,store,6,20,Westborough,11:30,12:00,7,1.23,4.22
+R28,Fri,van,store,7,200,Worcester,12:23,12:53,15,1.6,5.1
+R28,Fri,van,store,8,89,Clinton,13:09,13:39,11,1.88,5.88
+R28,Fri,van,store,9,203,Fitchburg,14:05,14:35,17,2.3,6.8
+R28,Fri,van,store,10,113,Westford,15:17,15:47,28,3.0,8.0
+R28,Fri,van,store,11,2,Billerica,16:09,16:39,15,3.38,8.88
+R28,Fri,van,back at DC,12,0,Wilmington,16:51,,8,3.58,9.07
+R29,Fri,straight_truck,leave DC,0,0,Wilmington,,07:35,0,0.0,0.0
+R29,Fri,straight_truck,store,1,92,Boston,08:00,08:30,17,0.42,0.93
+R29,Fri,straight_truck,store,2,208,Boston,08:32,09:02,1,0.45,1.45
+R29,Fri,straight_truck,store,3,244,Boston,09:05,09:35,2,0.5,2.0
+R29,Fri,straight_truck,store,4,209,Boston,09:38,10:08,2,0.55,2.55
+R29,Fri,straight_truck,store,5,79,Boston,10:12,10:42,3,0.62,3.12
+R29,Fri,straight_truck,store,6,90,West Roxbury,10:51,11:21,6,0.78,3.77
+R29,Fri,straight_truck,store,7,117,Auburndale,11:35,12:05,9,1.0,4.5
+R29,Fri,straight_truck,store,8,165,Weston,12:12,12:42,5,1.12,5.12
+R29,Fri,straight_truck,back at DC,9,0,Wilmington,13:15,,22,1.68,5.67
+R30,Fri,van,leave DC,0,0,Wilmington,,07:27,0,0.0,0.0
+R30,Fri,van,store,1,11,Weston,08:00,09:35,22,0.55,2.13
+R30,Fri,van,back at DC,2,0,Wilmington,10:08,,22,1.1,2.68

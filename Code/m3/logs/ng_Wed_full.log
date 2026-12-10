@@ -1,0 +1,62 @@
+Wed routes all: 50 orders, our plan 1193 miles; notebook = itself + 8 nearest
+  round   1: cost   1193.0  routes known 55     2.8s
+  round   2: cost   1193.0  routes known 95     5.3s
+  round   3: cost   1193.0  routes known 135     7.9s
+  round   5: cost   1193.0  routes known 215    13.0s
+  round  10: cost   1193.0  routes known 415    26.0s
+  round  15: cost   1193.0  routes known 615    43.5s
+  round  20: cost   1193.0  routes known 815    57.5s
+  round  25: cost   1193.0  routes known 1015    70.0s
+  round  30: cost   1193.0  routes known 1215    82.8s
+  round  35: cost   1193.0  routes known 1415    95.7s
+  round  40: cost   1193.0  routes known 1615   108.6s
+  round  45: cost   1193.0  routes known 1815   136.3s
+  round  50: cost   1193.0  routes known 2015   153.4s
+  round  55: cost   1193.0  routes known 2215   184.2s
+  round  60: cost   1193.0  routes known 2415   223.0s
+  round  65: cost   1193.0  routes known 2615   260.0s
+  round  70: cost   1182.7  routes known 2815   273.3s
+  round  75: cost   1160.1  routes known 3015   286.4s
+  round  80: cost   1155.2  routes known 3215   321.7s
+  round  85: cost   1138.3  routes known 3415   360.9s
+  round  90: cost   1136.4  routes known 3615   396.3s
+  round  95: cost   1131.3  routes known 3815   422.8s
+  round 100: cost   1121.2  routes known 4015   451.4s
+  round 105: cost   1108.1  routes known 4215   484.6s
+  round 110: cost   1098.6  routes known 4415   519.2s
+  round 115: cost   1096.5  routes known 4615   550.4s
+  round 120: cost   1093.9  routes known 4815   567.9s
+  round 123: cost   1093.9  scout found nothing -> floor
+FLOOR 1093.9  (our plan 1193, gap 9.1%)  123 rounds, 575.5s (4.59s per scout trip); routes with a repeat 3436 of 4872
+final mix:
+  0.60 x   272 mi  Worcester > Smithfield > Providence > East Providence > East Providence > Exeter > Newport > Duxbury > Rockland
+  0.54 x   324 mi  Keene > Keene > Northampton > Springfield > Windsor Locks > Windsor Locks > Windsor > Hartford > Hartford > Glastonbury > Storrs Mansfield > Storrs Mansfield
+  0.48 x    62 mi  Woburn > Woburn > Medford > Medford > Boston > Boston > Brighton > Boston > Boston > Boston > Boston > Boston > Boston > Medford > Medford > Woburn > Woburn
+  0.48 x    30 mi  Tewksbury > Lowell > Tewksbury
+  0.40 x   101 mi  Tewksbury > Tewksbury > Lowell > Marlborough > Framingham > Brighton > Boston > Boston > Boston > Boston > Boston > Boston > Boston > Boston
+  0.36 x   420 mi  Storrs Mansfield > Storrs Mansfield > East Hartford > Farmington > Farmington > Plainville > Bethany > Hamden > West Haven > Norwalk > Stamford > Stamford > Stamford
+  0.21 x   425 mi  Stamford > Stamford > Stamford > Norwalk > West Haven > Hamden > Bethany > Plainville > Farmington > Farmington > Hartford > Glastonbury > East Hartford
+  0.18 x   373 mi  Keene > Keene > Northampton > Windsor > Windsor Locks > Windsor Locks > Springfield > Northampton > Keene > Keene
+  0.18 x   412 mi  East Hartford > Hartford > Hartford > Farmington > Farmington > Plainville > Bethany > Hamden > West Haven > Norwalk > Stamford > Stamford > Stamford
+  0.11 x   327 mi  Storrs Mansfield > Storrs Mansfield > Glastonbury > East Hartford > Hartford > Windsor > Windsor Locks > Windsor Locks > Springfield > Northampton > Keene > Keene
+  0.11 x   425 mi  Stamford > Stamford > Stamford > Norwalk > West Haven > Hamden > Bethany > Plainville > Farmington > Farmington > Hartford > Glastonbury > East Hartford
+  0.08 x   269 mi  Framingham > Marlborough > Worcester > Smithfield > Providence > East Providence > East Providence > Exeter > Newport > Duxbury
+  0.08 x   217 mi  Framingham > Marlborough > Worcester > Smithfield > Providence > East Providence > East Providence > Duxbury > Rockland > Boston
+  0.08 x   254 mi  Rockland > Duxbury > Newport > Exeter > East Providence > East Providence > Smithfield > Marlborough > Framingham
+  0.06 x   254 mi  Framingham > Marlborough > Smithfield > Providence > East Providence > Exeter > Newport > Duxbury > Rockland
+  0.06 x   269 mi  Rockland > Duxbury > Newport > Exeter > Providence > East Providence > Worcester > Marlborough > Framingham
+  0.06 x   237 mi  Framingham > Marlborough > Smithfield > Providence > East Providence > East Providence > Exeter > Newport > Rockland
+  0.04 x   425 mi  Springfield > Windsor Locks > Windsor Locks > Windsor > Hartford > Hartford > Bethany > Hamden > West Haven > Norwalk > Stamford > Stamford > Stamford
+  0.04 x   417 mi  Springfield > Windsor Locks > Windsor Locks > Windsor > Farmington > Farmington > Plainville > Bethany > West Haven > Norwalk > Stamford > Stamford > Stamford
+  0.04 x   420 mi  Stamford > Stamford > Stamford > Norwalk > West Haven > Hamden > Plainville > Farmington > Farmington > Windsor > Windsor Locks > Windsor Locks > Springfield
+  0.04 x   425 mi  Springfield > Windsor Locks > Windsor Locks > Windsor > Farmington > Farmington > Plainville > Bethany > Hamden > Norwalk > Stamford > Stamford > Stamford
+  0.04 x   355 mi  Hamden > West Haven > Bethany > Plainville > Farmington > Farmington > Hartford > Hartford > Glastonbury > East Hartford > Windsor > Windsor Locks > Windsor Locks > Springfield
+  0.02 x    53 mi  Woburn > Woburn > Medford > Medford > Boston > Boston > Boston > Boston > Boston > Boston > Boston > Boston > Medford > Medford > Woburn > Woburn
+  0.02 x   129 mi  Boston > Boston > Boston > Boston > Boston > Boston > Brighton > Framingham > Marlborough > Worcester > Lowell > Tewksbury > Tewksbury
+  0.02 x   129 mi  Tewksbury > Tewksbury > Lowell > Worcester > Marlborough > Framingham > Brighton > Boston > Boston > Boston > Boston > Boston > Boston
+  0.02 x   126 mi  Boston > Boston > Boston > Boston > Boston > Boston > Brighton > Framingham > Marlborough > Worcester > Lowell > Tewksbury > Tewksbury
+  0.02 x   129 mi  Tewksbury > Tewksbury > Lowell > Worcester > Marlborough > Framingham > Brighton > Boston > Boston > Boston > Boston > Boston > Boston
+  0.02 x   129 mi  Tewksbury > Tewksbury > Lowell > Worcester > Marlborough > Framingham > Brighton > Boston > Boston > Boston > Boston > Boston > Boston
+  0.02 x   252 mi  Framingham > Marlborough > Worcester > Providence > East Providence > East Providence > Exeter > Newport > Rockland
+  0.02 x   269 mi  Framingham > Marlborough > Worcester > Smithfield > Providence > Exeter > Newport > Duxbury > Rockland
+  0.02 x   127 mi  Tewksbury > Tewksbury > Lowell > Worcester > Marlborough > Framingham > Brighton > Boston > Boston > Boston > Boston > Boston > Boston

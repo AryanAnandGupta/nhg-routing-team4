@@ -1,0 +1,124 @@
+store_zip,city,visits_per_week,old_days,new_days,changed,weekly_cube_ft3
+01060,Northampton,1,Wed,Wed,no,151
+01101,Springfield,1,Wed,Wed,no,140
+01420,Fitchburg,1,Fri,Fri,no,444
+01510,Clinton,1,Fri,Fri,no,390
+01570,Webster,1,Fri,Wed,yes,336
+01581,Westborough,2,Mon-Fri,Mon-Fri,no,213
+01606,Worcester,1,Wed,Fri,yes,159
+01701,Framingham,3,Wed-Thu-Fri,Mon-Wed-Thu,yes,380
+01730,Bedford,1,Tue,Thu,yes,226
+01752,Marlborough,3,Mon-Wed-Thu,Wed-Thu-Fri,yes,468
+01772,Southborough,1,Fri,Fri,no,119
+01801,Woburn,2,Wed-Fri,Tue-Fri,yes,656
+01821,Billerica,4,Mon-Tue-Thu-Fri,Mon-Tue-Thu-Fri,no,2505
+01843,Lawrence,1,Fri,Tue,yes,903
+01845,North Andover,1,Tue,Tue,no,397
+01854,Lowell,1,Wed,Thu,yes,159
+01867,Reading,2,Thu-Fri,Tue-Thu,yes,338
+01876,Tewksbury,1,Wed,Mon,yes,2800
+01886,Westford,1,Thu,Fri,yes,163
+01887,Wilmington,1,Tue,Thu,yes,491
+01890,Winchester,1,Thu,Tue,yes,250
+01910,Lynn,1,Tue,Thu,yes,100
+01970,Salem,1,Fri,Thu,yes,181
+01984,Wenham,1,Tue,Thu,yes,197
+02108,Boston,1,Thu,Thu,no,121
+02110,Boston,4,Mon-Tue-Wed-Thu,Mon-Wed-Thu-Fri,yes,1111
+02111,Boston,4,Mon-Wed-Thu-Fri,Mon-Wed-Thu-Fri,no,768
+02114,Boston,4,Mon-Tue-Wed-Fri,Mon-Wed-Thu-Fri,yes,861
+02115,Boston,4,Tue-Wed-Thu-Fri,Mon-Tue-Wed-Thu,yes,1237
+02116,Boston,2,Tue-Thu,Wed-Thu,yes,1145
+02120,Boston,2,Thu-Fri,Mon-Fri,yes,350
+02129,Charlestown,2,Mon-Fri,Mon-Thu,yes,1983
+02132,West Roxbury,1,Mon,Fri,yes,187
+02134,Allston,1,Thu,Tue,yes,142
+02135,Brighton,2,Mon-Wed,Tue-Thu,yes,297
+02138,Cambridge,3,Tue-Thu-Fri,Mon-Tue-Wed,yes,565
+02139,Cambridge,2,Tue-Thu,Tue-Thu,no,1036
+02142,Cambridge,2,Tue-Thu,Wed-Thu,yes,710
+02155,Medford,1,Wed,Tue,yes,239
+02188,Weymouth,1,Thu,Wed,yes,146
+02199,Boston,1,Fri,Thu,yes,161
+02210,Boston,2,Mon-Wed,Thu-Fri,yes,320
+02215,Boston,2,Tue-Thu,Mon-Wed,yes,982
+02332,Duxbury,1,Wed,Wed,no,176
+02370,Rockland,1,Wed,Wed,no,2077
+02451,Waltham,2,Thu-Fri,Tue-Fri,yes,2745
+02453,Waltham,1,Fri,Wed,yes,182
+02466,Auburndale,1,Mon,Fri,yes,161
+02467,Chestnut Hill,1,Tue,Thu,yes,143
+02481,Wellesley Hills,1,Tue,Thu,yes,409
+02493,Weston,4,Mon-Tue-Thu-Fri,Tue-Wed-Thu-Fri,yes,4256
+02747,North Dartmouth,1,Thu,Wed,yes,131
+02766,Norton,1,Thu,Tue,yes,345
+02822,Exeter,1,Wed,Wed,no,151
+02840,Newport,1,Wed,Wed,no,366
+02903,Providence,1,Wed,Tue,yes,241
+02914,East Providence,1,Wed,Wed,no,2202
+02917,Smithfield,1,Wed,Wed,no,212
+03054,Merrimack,1,Thu,Thu,no,319
+03101,Manchester,1,Thu,Thu,no,94
+03103,Manchester,1,Thu,Thu,no,197
+03109,Manchester,1,Thu,Thu,no,257
+03431,Keene,1,Wed,Wed,no,246
+03755,Hanover,2,Tue-Thu,Mon-Thu,yes,494
+03766,Lebanon,1,Thu,Mon,yes,193
+03820,Dover,1,Tue,Tue,no,237
+03906,North Berwick,1,Mon,Tue,yes,244
+04047,Parsonsfield,1,Tue,Mon,yes,243
+04092,Westbrook,1,Thu,Mon,yes,175
+04101,Portland,2,Thu-Fri,Mon-Tue,yes,575
+04276,Rumford,1,Tue,Tue,no,140
+05401,Burlington,1,Mon,Mon,no,325
+06032,Farmington,4,Mon-Tue-Wed-Fri,Mon-Wed-Thu-Fri,yes,2093
+06033,Glastonbury,3,Tue-Wed-Thu,Mon-Tue-Fri,yes,682
+06035,Granby,1,Fri,Fri,no,163
+06040,Manchester,2,Mon-Tue,Mon-Fri,yes,315
+06043,Bolton,1,Mon,Fri,yes,159
+06050,New Britain,1,Fri,Mon,yes,186
+06051,New Britain,1,Fri,Fri,no,423
+06062,Plainville,1,Wed,Fri,yes,286
+06082,Enfield,1,Tue,Wed,yes,256
+06084,Tolland,1,Fri,Mon,yes,78
+06091,West Hartland,1,Tue,Tue,no,257
+06095,Windsor,2,Mon-Wed,Wed-Fri,yes,251
+06096,Windsor Locks,2,Mon-Wed,Wed-Fri,yes,380
+06102,Hartford,1,Mon,Thu,yes,110
+06103,Hartford,3,Mon-Thu-Fri,Wed-Thu-Fri,yes,351
+06105,Hartford,3,Tue-Wed-Thu,Wed-Thu-Fri,yes,772
+06106,Hartford,1,Tue,Thu,yes,164
+06108,East Hartford,3,Mon-Wed-Fri,Wed-Thu-Fri,yes,1080
+06115,Hartford,1,Tue,Mon,yes,105
+06156,Hartford,4,Mon-Tue-Wed-Fri,Tue-Wed-Thu-Fri,yes,878
+06183,Hartford,2,Mon-Tue,Mon-Tue,no,649
+06241,Dayville,1,Mon,Wed,yes,102
+06269,Storrs Mansfield,2,Mon-Wed,Tue-Wed,yes,524
+06320,New London,4,Mon-Tue-Thu-Fri,Mon-Tue-Wed-Fri,yes,2184
+06340,Groton,4,Mon-Tue-Thu-Fri,Mon-Tue-Wed-Fri,yes,1135
+06349,Groton,1,Tue,Tue,no,81
+06415,Colchester,1,Mon,Wed,yes,213
+06451,Meriden,1,Thu,Mon,yes,225
+06457,Middletown,2,Mon-Tue,Mon-Tue,no,715
+06484,Shelton,1,Tue,Thu,yes,572
+06492,Wallingford,1,Thu,Mon,yes,103
+06510,New Haven,1,Thu,Thu,no,112
+06516,West Haven,1,Wed,Fri,yes,130
+06517,Hamden,2,Mon-Wed,Mon-Thu,yes,450
+06524,Bethany,5,Mon-Tue-Wed-Thu-Fri,Mon-Tue-Wed-Thu-Fri,no,1144
+06615,Stratford,1,Fri,Thu,yes,368
+06810,Danbury,1,Fri,Fri,no,261
+06814,Danbury,2,Thu-Fri,Tue-Fri,yes,564
+06824,Fairfield,1,Fri,Wed,yes,143
+06825,Fairfield,1,Mon,Thu,yes,127
+06830,Greenwich,1,Tue,Wed,yes,394
+06840,New Canaan,1,Thu,Thu,no,195
+06851,Norwalk,1,Thu,Fri,yes,348
+06854,Norwalk,3,Tue-Wed-Thu,Wed-Thu-Fri,yes,638
+06870,Old Greenwich,1,Fri,Wed,yes,126
+06877,Ridgefield,2,Thu-Fri,Wed-Fri,yes,297
+06897,Wilton,1,Mon,Fri,yes,163
+06901,Stamford,2,Wed-Fri,Wed-Thu,yes,323
+06902,Stamford,2,Tue-Fri,Tue-Thu,yes,1321
+06903,Stamford,1,Wed,Tue,yes,197
+06927,Stamford,3,Tue-Wed-Thu,Tue-Wed-Thu,no,573

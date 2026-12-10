@@ -1,0 +1,16 @@
+M2 floor: 261 orders in one pool, 45 stores with 2+ delivery days; head start 29259 legal routes; our M2 plan 6261
+  pass 1 round   1: LP   5680.7  best reduced cost  -849.98  routes 29259  scout   9.6s  total   0.2 min
+  pass 1 round   2: LP   5652.2  best reduced cost -1143.03  routes 29409  scout  11.4s  total   0.4 min
+  pass 1 round   3: LP   5652.2  best reduced cost -1064.99  routes 29559  scout  13.1s  total   0.6 min
+  pass 1 round   5: LP   5548.6  best reduced cost  -875.31  routes 29859  scout  15.6s  total   1.1 min
+  pass 1 round  10: LP   5449.5  best reduced cost  -420.64  routes 30609  scout  15.4s  total   2.4 min
+  pass 1 round  15: LP   5357.9  best reduced cost  -394.36  routes 31359  scout  14.4s  total   4.0 min
+  pass 1 round  20: LP   5266.2  best reduced cost  -340.55  routes 32109  scout   9.7s  total   5.1 min
+  pass 1 round  25: LP   5190.2  best reduced cost  -257.95  routes 32859  scout  19.6s  total   6.5 min
+  pass 1 round  30: LP   5047.5  best reduced cost  -272.45  routes 33609  scout  11.8s  total   7.6 min
+  pass 1 round  35: LP   4921.7  best reduced cost  -156.42  routes 34359  scout  17.5s  total   9.0 min
+  pass 1 round  40: LP   4802.7  best reduced cost  -129.48  routes 35109  scout  18.5s  total  11.0 min
+  pass 1 round  45: LP   4745.6  best reduced cost  -144.73  routes 35859  scout  10.6s  total  12.4 min
+  pass 1 round  50: LP   4680.5  best reduced cost   -96.07  routes 36609  scout   9.5s  total  13.2 min
+  pass 1 round  55: LP   4603.5  best reduced cost   -92.07  routes 37359  scout   8.8s  total  14.0 min
+  pass 1 round  60: LP   4493.5  best reduced cost   -94.88  routes 38109  scout   8.4s  total  14.9 min

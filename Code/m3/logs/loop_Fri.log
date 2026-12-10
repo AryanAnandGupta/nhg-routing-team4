@@ -1,0 +1,5 @@
+Fri: 47 orders, our plan 1244 miles; notebook starts at itself + 8 nearest, max 12
+pass 1: FLOOR   1155.8 (gap  7.6%) | 122 rounds,   278s | cheating routes in the mix 4 | notebook entries added 29 | largest notebook 12
+pass 2: FLOOR   1162.8 (gap  7.0%) | 19 rounds,    64s | cheating routes in the mix 2 | notebook entries added 5 | largest notebook 12
+pass 3: FLOOR   1164.7 (gap  6.8%) | 7 rounds,    20s | cheating routes in the mix 0 | notebook entries added 0 | largest notebook 12
+DONE Fri: floor 1164.7, our plan 1244, gap 6.8%, 363s, mix has repeats: False

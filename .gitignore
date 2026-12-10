@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Course material: never public (see Data/README.md)
+Data/*.xlsx
+*.xlsx
+*.xlsm
+Checker/
+*brief*.pdf
+*Brief*.pdf
+
+# Office lock files
+~$*
+
+# Scratch and reruns
+out/
+scratch/
+Code/results/m3_plan.csv
+Code/results/routes_*.json

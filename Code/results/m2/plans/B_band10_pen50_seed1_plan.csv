@@ -1,0 +1,33 @@
+route,day,vehicle,order_ids,stops,st_required_orders,miles,load_ft3,fill,leave_dc,last_store_done,back_at_dc,back_day,driving_at_last_store_h,duty_at_last_store_h,rest_on_way_home,tightest_rule,legal
+R01,Mon,van,23 178 117 225 13 258 175,7,0,462,2573,0.8041,07:36,17:58,08:59,next day,6.53,10.36,yes,18:00 close,yes
+R02,Mon,straight_truck,32 180 155 223 152 58 80 45,8,4,235,1385,0.9893,07:27,14:38,17:20,same day,3.17,7.17,no,truck space,yes
+R03,Mon,van,251 188 201 20 67 217 40 120 76 237 207,11,0,292,2091,0.6534,07:48,17:35,20:36,same day,4.27,9.77,no,18:00 close,yes
+R04,Mon,van,109 128 250 85 87 241 14 104 192 15 168,11,0,400,3069,0.9591,04:50,17:41,06:34,next day,7.12,12.86,yes,18:00 close,yes
+R05,Mon,van,135 6,2,0,12,2800,0.875,07:51,09:51,10:00,same day,0.15,2.0,no,van space,yes
+R06,Mon,straight_truck,255 90 28 70 209 244 162,7,6,57,1107,0.7907,07:36,12:06,12:32,same day,1.0,4.5,no,truck space,yes
+R07,Tue,van,88 121 50 150 57 243 101 49 68 29 26,11,0,312,1955,0.6109,05:15,17:54,18:33,same day,7.15,12.65,no,18:00 close,yes
+R08,Tue,straight_truck,4 22 66 8 72 140 92,7,2,72,1255,0.8964,07:44,12:36,13:02,same day,1.38,4.88,no,truck space,yes
+R09,Tue,van,234 132 181 182 146,5,0,452,1053,0.3291,06:35,17:30,06:23,next day,8.43,10.93,yes,18:00 close,yes
+R10,Tue,straight_truck,33 42 221 34 10 187 211,7,4,53,1313,0.9379,07:33,11:57,12:23,same day,0.9,4.4,no,truck space,yes
+R11,Tue,van,133 179 39 52 74 105 60 153 224 18 125 107,12,0,456,2692,0.8413,05:15,18:00,08:39,next day,6.75,12.75,yes,18:00 close,yes
+R12,Tue,straight_truck,177 235 216 148 254 212 78,7,4,237,1399,0.9993,05:09,14:23,14:35,same day,5.72,9.22,no,truck space,yes
+R13,Tue,straight_truck,122 51 9 186 163 239 71,7,6,39,1136,0.8114,07:33,11:35,12:02,same day,0.53,4.02,no,truck space,yes
+R14,Tue,van,108 176 25,3,0,41,3101,0.9691,07:48,10:39,11:08,same day,0.55,2.86,no,van space,yes
+R15,Wed,van,138 116 65 62 27 12 43,7,0,173,3130,0.9781,07:29,15:10,15:36,same day,3.9,7.7,no,van space,yes
+R16,Wed,van,54 261 171 257 53 156 48 115 246 123 35 167,12,0,416,2671,0.8347,04:24,17:53,06:48,next day,7.48,13.47,yes,18:00 close,yes
+R17,Wed,van,73 24 139 259 205 233 260,7,0,241,3153,0.9853,07:33,17:02,17:37,same day,5.45,9.49,no,van space,yes
+R18,Wed,straight_truck,149 200 238 36 248 253 220 55 81 231,10,3,288,1388,0.9914,07:14,16:36,19:26,same day,4.38,9.38,no,truck space,yes
+R19,Wed,straight_truck,206 77 158 91 96 240 173 38,8,6,44,1272,0.9086,07:35,12:23,12:41,same day,0.8,4.8,no,truck space,yes
+R20,Wed,van,37 1 7,3,0,18,952,0.2975,07:47,09:44,09:44,same day,0.45,1.95,no,van space,yes
+R21,Thu,van,5 142 154 232 141 185 118 69 210 99 196,11,0,138,2254,0.7044,07:51,16:32,16:48,same day,3.17,8.68,no,18:00 close,yes
+R22,Thu,straight_truck,127 119 63 61 102 229 219 100 75,9,3,325,1352,0.9657,05:12,17:17,17:50,same day,7.58,12.07,no,truck space,yes
+R23,Thu,straight_truck,95 46 31 97 131 215 190 124 103,9,8,44,1377,0.9836,07:33,12:42,13:09,same day,0.65,5.15,no,truck space,yes
+R24,Thu,straight_truck,245 189 79 183 202 222 170 151 84,9,4,237,1395,0.9964,07:33,15:29,17:59,same day,3.42,7.92,no,truck space,yes
+R25,Thu,van,134 247 214 227 147 137 197 256 166 93 160,11,0,424,2588,0.8087,04:44,17:48,06:50,next day,7.58,13.08,yes,18:00 close,yes
+R26,Thu,van,194 218 86 56 136 199 195 113 21,9,0,269,2924,0.9137,05:08,16:21,16:33,same day,6.52,11.22,no,van space,yes
+R27,Fri,van,44 143 17 204 111 213 41 94 30 161 114 193 106,13,0,349,2571,0.8034,04:59,17:51,06:12,next day,6.38,12.88,yes,18:00 close,yes
+R28,Fri,van,145 16 98 164 226 112 64 129 19 157 83 172 144,13,0,415,2825,0.8828,05:14,17:50,08:06,next day,6.1,12.6,yes,18:00 close,yes
+R29,Fri,straight_truck,159 184 47 82 236 169 242 174 165,9,9,62,1396,0.9971,07:35,13:05,13:38,same day,1.0,5.5,no,truck space,yes
+R30,Fri,van,2 191 249 228 198 130 89 203 3,9,0,181,3087,0.9647,07:48,16:33,16:50,same day,4.25,8.75,no,van space,yes
+R31,Fri,straight_truck,110 252 208 59 126 230,6,1,238,1012,0.7229,05:32,14:20,14:29,same day,5.8,8.8,no,truck space,yes
+R32,Fri,van,11,1,0,44,3153,0.9853,07:27,09:35,10:08,same day,0.55,2.13,no,van space,yes

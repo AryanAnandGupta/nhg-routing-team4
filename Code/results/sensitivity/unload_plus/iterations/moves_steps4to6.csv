@@ -1,0 +1,18 @@
+step,day,move_type,miles_change
+4,Tue,empty route,0
+5,Tue,2-opt,-2
+5,Tue,2-opt,-2
+5,Tue,2-opt,-2
+5,Tue,2-opt,-4
+5,Wed,2-opt,-1
+5,Wed,2-opt,-1
+5,Wed,2-opt,-7
+5,Thu,2-opt,-2
+5,Thu,2-opt,-2
+5,Thu,2-opt,-1
+5,Fri,2-opt,-2
+5,Fri,2-opt,-1
+5,Fri,2-opt,-1
+6,Mon,3-opt,-1
+6,Fri,swap stops,-4
+6,Fri,swap stops,-1

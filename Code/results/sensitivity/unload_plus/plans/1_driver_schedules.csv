@@ -1,0 +1,336 @@
+route,day,stop_no,order_id,city,arrive,unload_min,depart,leg_miles,driving_so_far_h,duty_so_far_h,note
+R01,Mon,0,0,Wilmington,,0,07:48,0,0,0,leave DC
+R01,Mon,1,251,Billerica,08:00,34.4,08:34,8,0.2,0.77,
+R01,Mon,2,32,Weston,09:00,34.6,09:34,17,0.63,1.77,
+R01,Mon,3,188,Weston,09:34,33.8,10:08,0,0.63,2.34,
+R01,Mon,4,117,Auburndale,10:16,34.8,10:51,5,0.75,3.04,
+R01,Mon,5,178,Brighton,11:00,35,11:35,6,0.9,3.78,
+R01,Mon,6,90,West Roxbury,11:44,35.6,12:19,6,1.05,4.52,
+R01,Mon,7,28,Boston,12:33,32.6,13:05,9,1.28,5.29,
+R01,Mon,8,70,Boston,13:05,36,13:41,0,1.28,5.89,
+R01,Mon,9,162,Boston,13:43,33.2,14:16,1,1.3,6.46,
+R01,Mon,10,23,Charlestown,14:19,80.3,15:39,2,1.35,7.85,
+R01,Mon,11,255,Charlestown,15:39,33.6,16:13,0,1.35,8.41,last store: the 11 h / 14 h limits apply up to here
+R01,Mon,12,0,Wilmington,16:37,0,,16,1.75,8.81,"back at DC, same day"
+R02,Mon,0,0,Wilmington,,0,07:33,0,0,0,leave DC
+R02,Mon,1,209,Boston,08:00,37.4,08:37,18,0.45,1.07,
+R02,Mon,2,244,Boston,08:40,34.9,09:15,2,0.5,1.7,
+R02,Mon,3,201,Marlborough,10:02,33.7,10:35,31,1.28,3.04,
+R02,Mon,4,20,Westborough,10:50,33.3,11:24,10,1.53,3.85,
+R02,Mon,5,67,Dayville,12:27,33.1,13:00,42,2.58,5.45,
+R02,Mon,6,217,Storrs Mansfield,13:39,36.6,14:15,26,3.23,6.71,
+R02,Mon,7,180,Bolton,14:36,34.8,15:11,14,3.58,7.64,
+R02,Mon,8,155,Manchester,15:20,35.5,15:56,6,3.73,8.38,
+R02,Mon,9,45,East Hartford,16:05,37.3,16:42,6,3.88,9.15,
+R02,Mon,10,192,Hartford,16:47,33.8,17:20,3,3.95,9.79,
+R02,Mon,11,58,Hartford,17:22,35.5,17:57,1,3.98,10.41,last store: the 11 h / 14 h limits apply up to here
+R02,Mon,12,0,Wilmington,20:44,0,,111,6.75,13.18,"back at DC, same day"
+R03,Mon,0,0,Wilmington,,0,06:14,0,0,0,leave DC
+R03,Mon,1,132,North Berwick,08:00,37.3,08:37,71,1.78,2.4,
+R03,Mon,2,152,Hartford,13:07,36.3,13:44,180,6.28,7.5,
+R03,Mon,3,223,Hartford,13:44,34.3,14:18,0,6.28,8.07,
+R03,Mon,4,80,Hartford,14:19,33.3,14:53,1,6.3,8.65,
+R03,Mon,5,104,Hartford,14:56,33.7,15:29,2,6.35,9.27,
+R03,Mon,6,14,Farmington,15:44,74.4,16:59,10,6.6,10.76,last store: the 11 h / 14 h limits apply up to here
+R03,Mon,7,0,Wilmington,20:00,0,,121,9.63,13.78,"back at DC, same day"
+R04,Mon,0,0,Wilmington,,0,05:08,0,0,0,leave DC
+R04,Mon,1,15,Windsor,08:00,34.7,08:35,115,2.88,3.45,
+R04,Mon,2,168,Windsor Locks,08:42,35.1,09:17,5,3,4.16,
+R04,Mon,3,109,Middletown,10:04,35.9,10:40,31,3.78,5.54,
+R04,Mon,4,128,Middletown,10:40,36.1,11:16,0,3.78,6.14,
+R04,Mon,5,40,Colchester,11:46,36.4,12:22,20,4.28,7.25,
+R04,Mon,6,76,New London,12:58,48.9,13:47,24,4.88,8.66,
+R04,Mon,7,120,New London,13:47,33.7,14:21,0,4.88,9.22,
+R04,Mon,8,207,Groton,14:28,34.4,15:03,5,5,9.92,
+R04,Mon,9,237,Groton,15:03,34.4,15:37,0,5,10.5,
+R04,Mon,10,250,Hamden,16:58,35,17:33,54,6.35,12.43,last store: the 11 h / 14 h limits apply up to here
+R04,Mon,,,on the road home,19:08,,05:08,62.9,7.92,14,10 h rest on the drive home (sleeper cab); ends next day
+R04,Mon,11,0,Wilmington,07:09,0,,81.1,2.03,2.03,"back at DC, next day; driving and duty count from 0 after the rest"
+R05,Mon,0,0,Wilmington,,0,04:21,0,0,0,leave DC
+R05,Mon,1,241,Bethany,08:00,34.6,08:35,146,3.65,4.23,
+R05,Mon,2,85,Fairfield,09:17,33.8,09:50,28,4.35,5.49,
+R05,Mon,3,87,Wilton,10:11,34.9,10:46,14,4.7,6.42,last store: the 11 h / 14 h limits apply up to here
+R05,Mon,4,0,Wilmington,15:12,0,,177,9.13,10.85,"back at DC, same day"
+R06,Mon,0,0,Wilmington,,0,02:59,0,0,0,leave DC
+R06,Mon,1,175,Burlington,08:00,34.8,08:35,201,5.03,5.61,
+R06,Mon,2,258,Burlington,08:35,35,09:10,0,5.03,6.19,last store: the 11 h / 14 h limits apply up to here
+R06,Mon,3,0,Wilmington,14:11,0,,201,10.05,11.21,"back at DC, same day"
+R07,Tue,0,0,Wilmington,,0,08:00,0,0,0,leave DC
+R07,Tue,1,7,Wilmington,08:00,44.7,08:45,0,0,0.75,
+R07,Tue,2,78,Billerica,08:57,34.4,09:31,8,0.2,1.52,
+R07,Tue,3,108,Billerica,09:31,37.8,10:09,0,0.2,2.15,
+R07,Tue,4,176,Bedford,10:18,36.8,10:55,6,0.35,2.91,
+R07,Tue,5,212,Weston,11:11,33.4,11:45,11,0.63,3.74,
+R07,Tue,6,26,Wellesley Hills,11:52,42.3,12:34,5,0.75,4.57,
+R07,Tue,7,221,Chestnut Hill,12:45,34.3,13:19,7,0.93,5.32,
+R07,Tue,8,42,Boston,13:27,34.1,14:01,5,1.05,6.01,
+R07,Tue,9,9,Cambridge,14:04,35.5,14:39,2,1.1,6.65,
+R07,Tue,10,163,Cambridge,14:39,33.6,15:13,0,1.1,7.21,
+R07,Tue,11,186,Cambridge,15:13,33.9,15:47,0,1.1,7.78,
+R07,Tue,12,71,Cambridge,15:48,34.9,16:23,1,1.13,8.39,
+R07,Tue,13,239,Cambridge,16:23,33.7,16:57,0,1.13,8.95,
+R07,Tue,14,72,Boston,17:00,36,17:36,2,1.18,9.6,last store: the 11 h / 14 h limits apply up to here
+R07,Tue,15,0,Wilmington,18:01,0,,17,1.6,10.02,"back at DC, same day"
+R08,Tue,0,0,Wilmington,,0,07:44,0,0,0,leave DC
+R08,Tue,1,4,North Andover,08:00,33.3,08:33,11,0.28,0.83,
+R08,Tue,2,22,North Andover,08:33,38.6,09:12,0,0.28,1.47,
+R08,Tue,3,66,Wenham,09:33,35.9,10:09,14,0.63,2.42,
+R08,Tue,4,8,Lynn,10:36,33,11:09,18,1.08,3.42,
+R08,Tue,5,92,Boston,11:25,36.8,12:02,11,1.35,4.31,
+R08,Tue,6,140,Boston,12:04,34.1,12:38,1,1.38,4.9,
+R08,Tue,7,33,Boston,12:41,37.4,13:18,2,1.43,5.58,
+R08,Tue,8,51,Boston,13:18,34.1,13:52,0,1.43,6.14,
+R08,Tue,9,122,Boston,13:52,38.5,14:31,0,1.43,6.79,
+R08,Tue,10,10,Boston,14:37,36.1,15:13,4,1.53,7.49,
+R08,Tue,11,34,Boston,15:13,39,15:52,0,1.53,8.14,
+R08,Tue,12,187,Cambridge,15:58,34.3,16:32,4,1.63,8.81,
+R08,Tue,13,211,Cambridge,16:32,34.2,17:06,0,1.63,9.38,last store: the 11 h / 14 h limits apply up to here
+R08,Tue,14,0,Wilmington,17:32,0,,17,2.05,9.8,"back at DC, same day"
+R09,Tue,0,0,Wilmington,,0,06:35,0,0,0,leave DC
+R09,Tue,1,234,Dover,08:00,37.1,08:37,57,1.43,2.04,
+R09,Tue,2,181,Parsonsfield,09:52,37.3,10:29,50,2.68,3.92,
+R09,Tue,3,182,Rumford,12:31,34.2,13:05,81,4.7,6.51,
+R09,Tue,4,146,Hanover,16:41,35.7,17:17,144,8.3,10.7,last store: the 11 h / 14 h limits apply up to here
+R09,Tue,,,on the road home,19:59,,05:59,108,11,13.4,10 h rest on the drive home (sleeper cab); ends next day
+R09,Tue,5,0,Wilmington,06:09,0,,7,0.18,0.18,"back at DC, next day; driving and duty count from 0 after the rest"
+R10,Tue,0,0,Wilmington,,0,05:15,0,0,0,leave DC
+R10,Tue,1,88,Manchester,08:00,33.9,08:34,110,2.75,3.32,
+R10,Tue,2,50,Glastonbury,08:41,33.9,09:15,5,2.88,4.01,
+R10,Tue,3,121,Glastonbury,09:15,37.3,09:53,0,2.88,4.63,
+R10,Tue,4,254,Hartford,10:05,33.3,10:38,8,3.08,5.38,
+R10,Tue,5,216,Hartford,10:39,37.9,11:17,1,3.1,6.04,
+R10,Tue,6,235,Hartford,11:17,33.2,11:51,0,3.1,6.59,
+R10,Tue,7,148,Hartford,11:52,44.9,12:37,1,3.13,7.37,
+R10,Tue,8,177,Hartford,12:43,34.9,13:18,4,3.23,8.05,
+R10,Tue,9,52,Farmington,13:31,35.4,14:07,9,3.45,8.86,
+R10,Tue,10,57,Middletown,14:40,35.4,15:15,22,4,10,
+R10,Tue,11,150,Middletown,15:15,34,15:49,0,4,10.57,
+R10,Tue,12,74,Bethany,16:30,36.3,17:06,27,4.68,11.85,last store: the 11 h / 14 h limits apply up to here
+R10,Tue,,,on the road home,19:15,,05:15,86.1,6.83,14,10 h rest on the drive home (sleeper cab); ends next day
+R10,Tue,13,0,Wilmington,06:45,0,,59.9,1.5,1.5,"back at DC, next day; driving and duty count from 0 after the rest"
+R11,Tue,0,0,Wilmington,,0,05:15,0,0,0,leave DC
+R11,Tue,1,133,Enfield,08:00,33.6,08:34,110,2.75,3.31,
+R11,Tue,2,179,Enfield,08:34,34.1,09:08,0,2.75,3.88,
+R11,Tue,3,39,West Hartland,10:00,37.7,10:38,35,3.63,5.38,
+R11,Tue,4,105,Shelton,12:05,47.2,12:52,58,5.08,7.62,
+R11,Tue,5,60,Norwalk,13:31,33.3,14:04,26,5.73,8.82,
+R11,Tue,6,153,Stamford,14:19,34.5,14:54,10,5.98,9.65,
+R11,Tue,7,224,Stamford,14:54,38.3,15:32,0,5.98,10.29,
+R11,Tue,8,18,Greenwich,15:43,41.8,16:24,7,6.15,11.16,
+R11,Tue,9,107,Stamford,16:39,33.2,17:13,10,6.4,11.96,
+R11,Tue,10,125,Stamford,17:13,35.5,17:48,0,6.4,12.55,last store: the 11 h / 14 h limits apply up to here
+R11,Tue,,,on the road home,19:15,,05:15,58,7.85,14,10 h rest on the drive home (sleeper cab); ends next day
+R11,Tue,11,0,Wilmington,08:27,0,,128,3.2,3.2,"back at DC, next day; driving and duty count from 0 after the rest"
+R12,Tue,0,0,Wilmington,,0,04:59,0,0,0,leave DC
+R12,Tue,1,29,Groton,08:00,36,08:36,121,3.03,3.62,
+R12,Tue,2,49,New London,08:43,37.7,09:21,5,3.15,4.38,
+R12,Tue,3,101,New London,09:21,33.1,09:54,0,3.15,4.93,
+R12,Tue,4,243,New London,09:54,32.7,10:27,0,3.15,5.47,
+R12,Tue,5,68,Groton,10:37,32.4,11:10,7,3.33,6.19,last store: the 11 h / 14 h limits apply up to here
+R12,Tue,6,0,Wilmington,14:14,0,,123,6.4,9.26,"back at DC, same day"
+R13,Wed,0,0,Wilmington,,0,07:51,0,0,0,leave DC
+R13,Wed,1,6,Tewksbury,08:00,111,09:51,6,0.15,2,
+R13,Wed,2,135,Tewksbury,09:51,33,10:24,0,0.15,2.55,
+R13,Wed,3,138,Lowell,10:38,34.8,11:12,9,0.38,3.35,
+R13,Wed,4,37,Woburn,11:44,33.8,12:18,21,0.9,4.44,
+R13,Wed,5,173,Medford,12:27,32.9,12:59,6,1.05,5.14,last store: the 11 h / 14 h limits apply up to here
+R13,Wed,6,0,Wilmington,13:17,0,,12,1.35,5.44,"back at DC, same day"
+R14,Wed,0,0,Wilmington,,0,07:47,0,0,0,leave DC
+R14,Wed,1,1,Woburn,08:00,40,08:40,9,0.23,0.89,
+R14,Wed,2,38,Medford,08:49,34.3,09:23,6,0.38,1.61,
+R14,Wed,3,96,Boston,09:32,33.2,10:05,6,0.53,2.32,
+R14,Wed,4,240,Boston,10:05,35.2,10:41,0,0.53,2.9,
+R14,Wed,5,43,Boston,10:42,34.6,11:17,1,0.55,3.5,
+R14,Wed,6,206,Boston,11:17,35.3,11:52,0,0.55,4.09,
+R14,Wed,7,73,Boston,11:54,33.6,12:27,1,0.58,4.68,
+R14,Wed,8,77,Boston,12:30,34.7,13:05,2,0.63,5.31,
+R14,Wed,9,91,Boston,13:11,37.5,13:48,4,0.73,6.03,
+R14,Wed,10,158,Boston,13:48,35.1,14:23,0,0.73,6.62,
+R14,Wed,11,260,Brighton,14:32,34,15:06,6,0.88,7.33,
+R14,Wed,12,149,Framingham,15:33,34.1,16:08,18,1.33,8.35,
+R14,Wed,13,116,Marlborough,16:17,34.9,16:51,6,1.48,9.08,
+R14,Wed,14,200,Worcester,17:20,34.8,17:55,19,1.95,10.14,last store: the 11 h / 14 h limits apply up to here
+R14,Wed,15,0,Wilmington,19:16,0,,54,3.3,11.49,"back at DC, same day"
+R15,Wed,0,0,Wilmington,,0,07:02,0,0,0,leave DC
+R15,Wed,1,24,Rockland,08:00,92.3,09:32,39,0.98,2.51,
+R15,Wed,2,139,Duxbury,09:56,35.3,10:32,16,1.38,3.5,
+R15,Wed,3,12,East Providence,11:53,48.2,12:41,54,2.73,5.66,
+R15,Wed,4,62,Providence,12:45,37.2,13:23,3,2.8,6.35,
+R15,Wed,5,253,Windsor,15:53,32.8,16:25,100,5.3,9.4,last store: the 11 h / 14 h limits apply up to here
+R15,Wed,6,0,Wilmington,19:18,0,,115,8.18,12.27,"back at DC, same day"
+R16,Wed,0,0,Wilmington,,0,06:15,0,0,0,leave DC
+R16,Wed,1,65,Smithfield,08:00,36.4,08:36,70,1.75,2.36,
+R16,Wed,2,27,East Providence,08:56,77.8,10:14,13,2.08,3.98,
+R16,Wed,3,233,Exeter,10:56,34.5,11:30,28,2.78,5.25,
+R16,Wed,4,205,Newport,12:02,41,12:43,21,3.3,6.46,
+R16,Wed,5,106,Storrs Mansfield,14:37,35.6,15:12,76,5.2,8.95,
+R16,Wed,6,193,Storrs Mansfield,15:12,33.5,15:46,0,5.2,9.51,
+R16,Wed,7,167,Glastonbury,16:19,34.2,16:53,22,5.75,10.63,
+R16,Wed,8,238,East Hartford,17:07,37.4,17:44,9,5.98,11.48,last store: the 11 h / 14 h limits apply up to here
+R16,Wed,,,on the road home,20:15,,06:15,100.7,8.49,14,10 h rest on the drive home (sleeper cab); ends next day
+R16,Wed,9,0,Wilmington,06:26,0,,7.3,0.18,0.18,"back at DC, next day; driving and duty count from 0 after the rest"
+R17,Wed,0,0,Wilmington,,0,05:50,0,0,0,leave DC
+R17,Wed,1,13,Keene,08:00,33.5,08:34,87,2.18,2.73,
+R17,Wed,2,225,Keene,08:34,33.9,09:07,0,2.18,3.3,
+R17,Wed,3,231,Northampton,10:39,34.5,11:13,61,3.7,5.4,
+R17,Wed,4,81,Springfield,11:42,34.2,12:16,19,4.18,6.44,
+R17,Wed,5,55,Windsor Locks,12:39,33.4,13:12,15,4.55,7.37,
+R17,Wed,6,220,Windsor Locks,13:12,32.9,13:45,0,4.55,7.92,
+R17,Wed,7,35,Hartford,14:07,37.1,14:44,15,4.93,8.92,
+R17,Wed,8,248,Hartford,14:46,34.5,15:20,1,4.95,9.52,
+R17,Wed,9,123,Farmington,15:35,34.5,16:10,10,5.2,10.34,
+R17,Wed,10,246,Farmington,16:10,33.9,16:44,0,5.2,10.91,
+R17,Wed,11,115,Plainville,16:51,38.6,17:30,5,5.33,11.67,last store: the 11 h / 14 h limits apply up to here
+R17,Wed,,,on the road home,19:50,,05:50,93,7.65,14,10 h rest on the drive home (sleeper cab); ends next day
+R17,Wed,12,0,Wilmington,06:37,0,,32,0.8,0.8,"back at DC, next day; driving and duty count from 0 after the rest"
+R18,Wed,0,0,Wilmington,,0,04:24,0,0,0,leave DC
+R18,Wed,1,54,Hamden,08:00,38.5,08:38,144,3.6,4.24,
+R18,Wed,2,261,West Haven,08:52,33.9,09:26,9,3.83,5.03,
+R18,Wed,3,48,Bethany,09:45,41.9,10:27,13,4.15,6.05,
+R18,Wed,4,171,Norwalk,11:26,41.3,12:07,39,5.13,7.72,
+R18,Wed,5,257,Stamford,12:22,37.1,12:59,10,5.38,8.59,
+R18,Wed,6,53,Stamford,13:10,33.4,13:43,7,5.55,9.32,
+R18,Wed,7,156,Stamford,13:46,35.9,14:22,2,5.6,9.96,last store: the 11 h / 14 h limits apply up to here
+R18,Wed,,,on the road home,18:24,,04:24,161.4,9.64,14,10 h rest on the drive home (sleeper cab); ends next day
+R18,Wed,8,0,Wilmington,05:01,0,,24.6,0.61,0.61,"back at DC, next day; driving and duty count from 0 after the rest"
+R19,Thu,0,0,Wilmington,,0,07:51,0,0,0,leave DC
+R19,Thu,1,5,Reading,08:00,36.2,08:36,6,0.15,0.75,
+R19,Thu,2,21,Billerica,08:51,71.9,10:03,10,0.4,2.2,
+R19,Thu,3,196,Winchester,10:17,37.5,10:54,9,0.63,3.05,
+R19,Thu,4,99,Cambridge,11:03,35.2,11:38,6,0.78,3.79,
+R19,Thu,5,97,Cambridge,11:41,36.1,12:17,2,0.83,4.44,
+R19,Thu,6,210,Cambridge,12:17,42,12:59,0,0.83,5.14,
+R19,Thu,7,31,Cambridge,13:01,35.2,13:36,1,0.85,5.75,
+R19,Thu,8,46,Cambridge,13:36,34.1,14:10,0,0.85,6.32,
+R19,Thu,9,95,Cambridge,14:10,33.4,14:44,0,0.85,6.88,
+R19,Thu,10,159,Boston,14:47,33.6,15:20,2,0.9,7.49,last store: the 11 h / 14 h limits apply up to here
+R19,Thu,11,0,Wilmington,15:46,0,,17,1.33,7.91,"back at DC, same day"
+R20,Thu,0,0,Wilmington,,0,07:35,0,0,0,leave DC
+R20,Thu,1,184,Boston,08:00,34.6,08:35,17,0.43,1,
+R20,Thu,2,141,Boston,08:36,33.7,09:10,1,0.45,1.59,
+R20,Thu,3,185,Boston,09:10,34.7,09:45,0,0.45,2.17,
+R20,Thu,4,202,Boston,09:46,33.6,10:20,1,0.48,2.75,
+R20,Thu,5,103,Boston,10:21,33.9,10:55,1,0.5,3.34,
+R20,Thu,6,189,Boston,10:55,33.7,11:29,0,0.5,3.9,
+R20,Thu,7,245,Boston,11:29,36.8,12:06,0,0.5,4.52,
+R20,Thu,8,69,Boston,12:09,34.2,12:43,2,0.55,5.14,
+R20,Thu,9,118,Boston,12:43,33.5,13:16,0,0.55,5.7,
+R20,Thu,10,183,Boston,13:16,36.1,13:52,0,0.55,6.3,
+R20,Thu,11,79,Boston,13:54,34.4,14:28,1,0.58,6.9,
+R20,Thu,12,131,Allston,14:36,34.3,15:10,5,0.7,7.59,
+R20,Thu,13,124,Boston,15:13,34.8,15:48,2,0.75,8.22,
+R20,Thu,14,190,Boston,15:48,34.2,16:22,0,0.75,8.79,
+R20,Thu,15,215,Boston,16:22,35.3,16:57,0,0.75,9.38,
+R20,Thu,16,75,Weston,17:23,33.7,17:57,17,1.18,10.37,last store: the 11 h / 14 h limits apply up to here
+R20,Thu,17,0,Wilmington,18:30,0,,22,1.73,10.92,"back at DC, same day"
+R21,Thu,0,0,Wilmington,,0,07:32,0,0,0,leave DC
+R21,Thu,1,25,Waltham,08:00,108.4,09:48,19,0.48,2.28,
+R21,Thu,2,100,Weston,09:54,38,10:32,4,0.58,3.01,
+R21,Thu,3,142,Weston,10:32,35.9,11:08,0,0.58,3.61,
+R21,Thu,4,56,Manchester,12:29,32.8,13:02,54,1.93,5.51,last store: the 11 h / 14 h limits apply up to here
+R21,Thu,5,0,Wilmington,14:01,0,,39,2.9,6.48,"back at DC, same day"
+R22,Thu,0,0,Wilmington,,0,07:26,0,0,0,leave DC
+R22,Thu,1,113,Westford,08:00,34.9,08:35,23,0.58,1.16,
+R22,Thu,2,195,Merrimack,09:09,39.6,09:49,23,1.15,2.39,
+R22,Thu,3,199,Manchester,10:07,35.9,10:43,12,1.45,3.29,
+R22,Thu,4,136,Manchester,10:50,37.7,11:28,5,1.58,4.04,
+R22,Thu,5,229,Marlborough,13:06,35.4,13:41,65,3.2,6.26,
+R22,Thu,6,219,Framingham,13:50,34.1,14:24,6,3.35,6.98,
+R22,Thu,7,232,Weymouth,15:17,34.4,15:51,35,4.23,8.42,
+R22,Thu,8,154,Norton,16:42,40.4,17:22,34,5.08,9.95,last store: the 11 h / 14 h limits apply up to here
+R22,Thu,9,0,Wilmington,18:46,0,,56,6.48,11.35,"back at DC, same day"
+R23,Thu,0,0,Wilmington,,0,06:05,0,0,0,leave DC
+R23,Thu,1,259,North Dartmouth,08:00,33.9,08:34,77,1.93,2.49,
+R23,Thu,2,93,Groton,10:31,36.6,11:08,78,3.88,5.05,
+R23,Thu,3,160,Groton,11:08,37.8,11:45,0,3.88,5.68,
+R23,Thu,4,166,New London,11:53,44.2,12:37,5,4,6.54,
+R23,Thu,5,102,Glastonbury,13:43,35,14:18,44,5.1,8.23,
+R23,Thu,6,36,Hartford,14:30,33.1,15:03,8,5.3,8.98,
+R23,Thu,7,127,Hartford,15:06,33.8,15:40,2,5.35,9.59,
+R23,Thu,8,134,Meriden,16:17,36.8,16:54,25,5.98,10.83,
+R23,Thu,9,61,Wallingford,17:08,33.1,17:41,9,6.2,11.6,last store: the 11 h / 14 h limits apply up to here
+R23,Thu,,,on the road home,20:05,,06:05,95.8,8.6,14,10 h rest on the drive home (sleeper cab); ends next day
+R23,Thu,10,0,Wilmington,07:00,0,,37.2,0.93,0.93,"back at DC, next day; driving and duty count from 0 after the rest"
+R24,Thu,0,0,Wilmington,,0,05:32,0,0,0,leave DC
+R24,Thu,1,151,Portland,08:00,33.2,08:33,99,2.48,3.03,
+R24,Thu,2,170,Portland,08:33,35.6,09:09,0,2.48,3.62,
+R24,Thu,3,222,Portland,09:09,33.2,09:42,0,2.48,4.17,
+R24,Thu,4,84,Westbrook,09:52,35.3,10:28,7,2.65,4.94,
+R24,Thu,5,86,Lebanon,14:35,35.8,15:11,165,6.78,9.66,
+R24,Thu,6,194,Hanover,15:33,33.4,16:07,15,7.15,10.59,
+R24,Thu,7,218,Hanover,16:07,35.8,16:43,0,7.15,11.19,last store: the 11 h / 14 h limits apply up to here
+R24,Thu,,,on the road home,19:32,,05:32,112.6,9.96,14,10 h rest on the drive home (sleeper cab); ends next day
+R24,Thu,8,0,Wilmington,05:35,0,,2.4,0.06,0.06,"back at DC, next day; driving and duty count from 0 after the rest"
+R25,Thu,0,0,Wilmington,,0,04:21,0,0,0,leave DC
+R25,Thu,1,119,Bethany,08:00,34.1,08:34,146,3.65,4.22,
+R25,Thu,2,63,New Haven,08:51,33.4,09:24,11,3.93,5.05,
+R25,Thu,3,197,Norwalk,10:15,40.4,10:55,34,4.78,6.57,
+R25,Thu,4,256,Norwalk,11:01,34.6,11:36,4,4.88,7.25,
+R25,Thu,5,137,New Canaan,11:50,35.9,12:25,9,5.1,8.07,
+R25,Thu,6,147,Stamford,12:39,35.2,13:14,9,5.33,8.88,
+R25,Thu,7,227,Ridgefield,13:37,33.8,14:10,15,5.7,9.82,
+R25,Thu,8,214,Danbury,14:21,37.5,14:58,7,5.88,10.62,
+R25,Thu,9,247,Danbury,14:58,35,15:33,0,5.88,11.21,last store: the 11 h / 14 h limits apply up to here
+R25,Thu,,,on the road home,18:21,,04:21,111.8,8.67,14,10 h rest on the drive home (sleeper cab); ends next day
+R25,Thu,10,0,Wilmington,05:50,0,,59.2,1.48,1.48,"back at DC, next day; driving and duty count from 0 after the rest"
+R26,Fri,0,0,Wilmington,,0,07:51,0,0,0,leave DC
+R26,Fri,1,230,Reading,08:00,34,08:34,6,0.15,0.72,
+R26,Fri,2,126,Woburn,08:41,35.9,09:17,5,0.28,1.44,
+R26,Fri,3,2,Billerica,09:31,46.7,10:17,9,0.5,2.44,
+R26,Fri,4,191,Waltham,10:38,33.9,11:12,14,0.85,3.36,
+R26,Fri,5,165,Weston,11:18,33.8,11:52,4,0.95,4.02,
+R26,Fri,6,174,Waltham,11:58,35.5,12:34,4,1.05,4.71,
+R26,Fri,7,242,Cambridge,12:46,33.3,13:19,8,1.25,5.47,
+R26,Fri,8,82,Boston,13:28,34.8,14:03,6,1.4,6.2,
+R26,Fri,9,169,Boston,14:04,36.1,14:40,1,1.43,6.82,
+R26,Fri,10,236,Boston,14:42,36.6,15:19,1,1.45,7.46,
+R26,Fri,11,47,Boston,15:23,33.6,15:57,3,1.53,8.09,
+R26,Fri,12,208,Boston,16:00,34.2,16:34,2,1.58,8.71,
+R26,Fri,13,59,Charlestown,16:37,35.6,17:12,2,1.63,9.36,last store: the 11 h / 14 h limits apply up to here
+R26,Fri,14,0,Wilmington,17:36,0,,16,2.03,9.76,"back at DC, same day"
+R27,Fri,0,0,Wilmington,,0,07:44,0,0,0,leave DC
+R27,Fri,1,3,Lawrence,08:00,57.1,08:57,11,0.28,1.23,
+R27,Fri,2,252,Salem,09:42,35.4,10:18,30,1.03,2.57,
+R27,Fri,3,249,Framingham,11:18,33.2,11:51,40,2.03,4.12,
+R27,Fri,4,228,Southborough,12:03,33.6,12:36,8,2.23,4.88,
+R27,Fri,5,198,Westborough,12:47,33.1,13:20,7,2.4,5.61,
+R27,Fri,6,89,Clinton,13:47,41.7,14:29,18,2.85,6.75,
+R27,Fri,7,203,Fitchburg,14:54,43.3,15:37,17,3.28,7.9,
+R27,Fri,8,130,Webster,16:45,40.1,17:25,45,4.4,9.69,last store: the 11 h / 14 h limits apply up to here
+R27,Fri,9,0,Wilmington,19:10,0,,70,6.15,11.44,"back at DC, same day"
+R28,Fri,0,0,Wilmington,,0,07:27,0,0,0,leave DC
+R28,Fri,1,11,Weston,08:00,124.6,10:05,22,0.55,2.63,last store: the 11 h / 14 h limits apply up to here
+R28,Fri,2,0,Wilmington,10:38,0,,22,1.1,3.18,"back at DC, same day"
+R29,Fri,0,0,Wilmington,,0,05:38,0,0,0,leave DC
+R29,Fri,1,114,Tolland,08:00,32.3,08:32,95,2.38,2.91,
+R29,Fri,2,30,East Hartford,08:59,36.2,09:35,18,2.83,3.97,
+R29,Fri,3,94,East Hartford,09:35,34.5,10:10,0,2.83,4.54,
+R29,Fri,4,161,East Hartford,10:10,37.1,10:47,0,2.83,5.16,
+R29,Fri,5,145,Hartford,10:52,33.7,11:25,3,2.9,5.8,
+R29,Fri,6,16,Hartford,11:27,37.7,12:04,1,2.93,6.45,
+R29,Fri,7,213,Farmington,12:19,34.6,12:54,10,3.18,7.28,
+R29,Fri,8,111,New Britain,13:08,35.6,13:43,9,3.4,8.09,
+R29,Fri,9,204,New Britain,13:45,42.7,14:27,1,3.43,8.83,
+R29,Fri,10,98,Bethany,15:09,32.9,15:42,28,4.13,10.08,
+R29,Fri,11,164,Bethany,15:42,34.5,16:17,0,4.13,10.65,
+R29,Fri,12,112,Stratford,16:53,35.4,17:28,24,4.73,11.84,last store: the 11 h / 14 h limits apply up to here
+R29,Fri,,,on the road home,19:38,,05:38,86.2,6.88,14,10 h rest on the drive home (sleeper cab); ends next day
+R29,Fri,13,0,Wilmington,07:34,0,,77.8,1.94,1.94,"back at DC, next day; driving and duty count from 0 after the rest"
+R30,Fri,0,0,Wilmington,,0,05:32,0,0,0,leave DC
+R30,Fri,1,110,Portland,08:00,35.3,08:35,99,2.48,3.06,
+R30,Fri,2,17,New London,13:50,40.3,14:31,210,7.73,8.99,
+R30,Fri,3,143,New London,14:31,34.9,15:06,0,7.73,9.57,
+R30,Fri,4,44,Groton,15:13,34.9,15:48,5,7.85,10.27,last store: the 11 h / 14 h limits apply up to here
+R30,Fri,5,0,Wilmington,18:49,0,,121,10.88,13.3,"back at DC, same day"
+R31,Fri,0,0,Wilmington,,0,04:53,0,0,0,leave DC
+R31,Fri,1,41,Granby,08:00,34.9,08:35,125,3.13,3.71,
+R31,Fri,2,226,Stratford,10:26,35.6,11:02,74,4.98,6.15,
+R31,Fri,3,64,Fairfield,11:24,34.3,11:58,15,5.35,7.1,
+R31,Fri,4,83,Ridgefield,12:25,35.2,13:00,18,5.8,8.13,
+R31,Fri,5,144,Danbury,13:11,34.4,13:45,7,5.98,8.88,
+R31,Fri,6,172,Danbury,13:50,37.8,14:28,3,6.05,9.59,
+R31,Fri,7,19,Stamford,15:13,56.9,16:10,30,6.8,11.28,
+R31,Fri,8,129,Stamford,16:11,32.6,16:44,1,6.83,11.85,
+R31,Fri,9,157,Old Greenwich,16:48,33.8,17:22,3,6.9,12.49,last store: the 11 h / 14 h limits apply up to here
+R31,Fri,,,on the road home,18:53,,04:53,60.3,8.41,14,10 h rest on the drive home (sleeper cab); ends next day
+R31,Fri,10,0,Wilmington,08:08,0,,130.7,3.27,3.27,"back at DC, next day; driving and duty count from 0 after the rest"

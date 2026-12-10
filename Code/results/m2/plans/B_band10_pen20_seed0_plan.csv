@@ -1,0 +1,33 @@
+route,day,vehicle,order_ids,stops,st_required_orders,miles,load_ft3,fill,leave_dc,last_store_done,back_at_dc,back_day,driving_at_last_store_h,duty_at_last_store_h,rest_on_way_home,tightest_rule,legal
+R01,Mon,van,146 258 175 225 13,5,0,461,760,0.2375,05:08,16:59,05:09,next day,9.35,11.85,yes,18:00 close,yes
+R02,Mon,straight_truck,255 70 28 209 244 162 178 117 251,9,6,62,1392,0.9943,07:36,13:27,13:39,same day,1.35,5.85,no,truck space,yes
+R03,Mon,van,23 90 237 207 120 76 67,7,0,253,3013,0.9416,07:36,15:41,17:46,same day,4.25,8.09,no,van space,yes
+R04,Mon,van,45 192 104 127 14 241 250 109 128 40 180,11,0,333,3193,0.9978,05:18,16:44,05:22,next day,5.7,11.44,yes,van space,yes
+R05,Mon,van,135 6,2,0,12,2800,0.875,07:51,09:51,10:00,same day,0.15,2.0,no,van space,yes
+R06,Mon,straight_truck,188 32 201 20 155 223 58 152 15,9,3,248,1393,0.995,07:27,15:17,18:09,same day,3.33,7.83,no,truck space,yes
+R07,Tue,van,29 243 101 49 68 50 121 145 52 39 168 133 179,13,0,365,2087,0.6522,04:59,17:51,06:36,next day,6.38,12.88,yes,18:00 close,yes
+R08,Tue,van,64 87 125 107 18 224 153 60 85 105 74 150 57,13,0,420,2745,0.8578,03:51,17:41,06:51,next day,7.33,13.82,yes,duty 14 h,yes
+R09,Tue,van,8 66 234 181 182 110,6,0,389,1094,0.3419,07:30,17:45,20:14,same day,7.25,10.25,no,18:00 close,yes
+R10,Tue,straight_truck,78 176 212 26 221 42 239,7,3,63,1295,0.925,07:48,12:26,12:53,same day,1.12,4.62,no,truck space,yes
+R11,Tue,straight_truck,71 186 163 9 10 34 211 187,8,5,43,1384,0.9886,07:33,12:12,12:38,same day,0.65,4.65,no,truck space,yes
+R12,Tue,straight_truck,92 140 72 122 51 33,6,5,38,1226,0.8757,07:35,11:05,11:32,same day,0.5,3.5,no,truck space,yes
+R13,Tue,straight_truck,88 254 80 177 235 216 148,7,4,237,1380,0.9857,05:15,11:53,14:41,same day,3.12,6.62,no,truck space,yes
+R14,Tue,van,108 25,2,0,41,2875,0.8984,07:48,10:09,10:38,same day,0.55,2.36,no,van space,yes
+R15,Wed,straight_truck,231 81 220 55 253 41 248 167 193 106,10,1,303,1351,0.965,05:11,15:24,17:45,same day,5.23,10.22,no,truck space,yes
+R16,Wed,van,232 24 139 259 205 233 38,7,0,241,3190,0.9969,07:11,16:56,17:14,same day,5.73,9.76,no,van space,yes
+R17,Wed,straight_truck,206 77 96 240 158 91 260 149,8,7,79,1302,0.93,07:35,12:47,13:33,same day,1.2,5.2,no,truck space,yes
+R18,Wed,van,54 261 171 257 53 156 48 115 246 123 35 238,12,0,402,2777,0.8678,04:24,17:45,06:27,next day,7.35,13.35,yes,18:00 close,yes
+R19,Wed,van,173 116 65 62 27 12 73 43,8,0,161,3187,0.9959,07:42,15:36,16:01,same day,3.6,7.9,no,van space,yes
+R20,Thu,van,204 247 214 227 147 137 197 256 166 93 160,11,0,421,2786,0.8706,05:00,18:00,07:02,next day,7.5,13.0,yes,18:00 close,yes
+R21,Thu,van,86 218 194 132 222 151 170 84,8,0,376,1315,0.4109,05:21,16:15,18:45,same day,6.9,10.9,no,18:00 close,yes
+R22,Thu,straight_truck,142 219 229 36 102 61 63 119 134,9,2,326,1360,0.9714,07:27,16:50,20:06,same day,4.88,9.38,no,truck space,yes
+R23,Thu,van,5 37 1 196 99 210 103 189 141 185,10,0,45,2024,0.6325,07:51,13:32,13:59,same day,0.68,5.67,no,van space,yes
+R24,Thu,straight_truck,31 97 190 124 215 131 75 100,8,8,59,1383,0.9879,07:33,12:29,13:02,same day,0.93,4.92,no,truck space,yes
+R25,Thu,straight_truck,95 46 202 118 69 183 79 245,8,6,43,1208,0.8629,07:33,12:11,12:38,same day,0.62,4.62,no,truck space,yes
+R26,Thu,van,136 56 199 195 113 138 21,7,0,106,2585,0.8078,07:06,13:15,13:27,same day,2.45,6.15,no,van space,yes
+R27,Fri,van,16 213 111 164 98 226 112 19 157 129 83 172 144,13,0,418,2900,0.9062,05:12,17:53,08:09,next day,6.17,12.68,yes,18:00 close,yes
+R28,Fri,van,2 154 44 17 143 217 114 161 94 30,10,0,308,2462,0.7694,07:48,17:48,20:30,same day,5.0,10.0,no,18:00 close,yes
+R29,Fri,straight_truck,184 159 47 82 236 169 242 174 165,9,9,62,1396,0.9971,07:35,13:05,13:38,same day,1.0,5.5,no,truck space,yes
+R30,Fri,straight_truck,7 126 59 208 252 230,6,1,61,1326,0.9471,08:00,12:23,12:32,same day,1.38,4.38,no,truck space,yes
+R31,Fri,van,191 249 228 198 130 200 89 203 3 4 22,11,0,183,3087,0.9647,07:32,17:20,17:36,same day,4.3,9.8,no,van space,yes
+R32,Fri,van,11,1,0,44,3153,0.9853,07:27,09:35,10:08,same day,0.55,2.13,no,van space,yes

@@ -1,0 +1,4 @@
+openpyxl>=3.1
+numpy>=1.24
+scipy>=1.11   # milp (HiGHS) for the M2 day-assignment model
+pywin32; sys_platform == "win32"   # only for check_excel.py (needs Excel)
