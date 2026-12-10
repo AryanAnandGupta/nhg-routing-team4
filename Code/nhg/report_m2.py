@@ -110,7 +110,7 @@ def write_day_plan_csv(inst_home, bl: list[Block], assign: dict, path: Path) -> 
 
 def write_checker_m2(ev: MixedEvaluator, plan, path: Path) -> None:
     """Input for tests/independent_check_m2.py: day, truck, order ids, one route per line."""
-    with open(path, "w", encoding="utf-8") as f:
+    with open(path, "w", encoding="utf-8", newline="\n") as f:
         for day, r, veh, _ in route_rows(ev, plan):
             f.write(f"{day},{veh.name},{' '.join(map(str, r))}\n")
 
@@ -137,4 +137,4 @@ def results_markdown(rows: list[dict], best: str, m1: dict, path: Path, extra: l
                      f"{r['stores_with_changed_days']} | {r['max_day_cube_vs_avg']:+.1%} / {r['min_day_cube_vs_avg']:+.1%} | "
                      f"{r['run_time_s']} |")
     lines += [""] + extra
-    path.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    path.write_text("\n".join(lines) + "\n", encoding="utf-8", newline="\n")
