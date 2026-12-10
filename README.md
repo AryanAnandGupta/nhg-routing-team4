@@ -11,8 +11,9 @@
 ![Python 3.12](https://img.shields.io/badge/python-3.12-3776ab?logo=python&logoColor=white)
 ![Reproduces 19 of 19 numbers](https://img.shields.io/badge/reproduces-19%20of%2019%20numbers-2ea44f)
 [![Final report](https://img.shields.io/badge/final%20report-PDF-2a78d6)](reports/NHG_Team4_Final_Report.pdf)
+[![Results dashboard](https://img.shields.io/badge/results-dashboard-eb6834)](https://aryananandgupta.github.io/nhg-routing-team4/)
 
-**[Final report](reports/NHG_Team4_Final_Report.pdf)** &nbsp;·&nbsp; **[Pitch deck](reports/NHG_Team4_Pitch_Deck.pdf)** &nbsp;·&nbsp; [Results](#results) &nbsp;·&nbsp; [How it works](#how-it-works) &nbsp;·&nbsp; [Reproduce](#reproduce) &nbsp;·&nbsp; [Runbook](RUNBOOK.md)
+**[Final report](reports/NHG_Team4_Final_Report.pdf)** &nbsp;·&nbsp; **[Pitch deck](reports/NHG_Team4_Pitch_Deck.pdf)** &nbsp;·&nbsp; **[Results dashboard](https://aryananandgupta.github.io/nhg-routing-team4/)** &nbsp;·&nbsp; [Results](#results) &nbsp;·&nbsp; [How it works](#how-it-works) &nbsp;·&nbsp; [Reproduce](#reproduce) &nbsp;·&nbsp; [Runbook](RUNBOOK.md)
 
 </div>
 
@@ -21,7 +22,7 @@
 Northeastern Home Goods ships **261 orders a week** from one warehouse in Wilmington, MA to **123 stores** across New England. This engine decides which truck visits which stores, in what order and on which day, so the fleet drives as few road miles as possible while every route keeps the rules on truck space, store hours and driver hours.
 
 > [!TIP]
-> **Reviewing this project? Start with the [final report](reports/NHG_Team4_Final_Report.pdf)** (12 pages). Nothing needs to be run: every plan, schedule and log is already in this repository.
+> **Reviewing this project? Start with the [final report](reports/NHG_Team4_Final_Report.pdf)** (12 pages), or click through the **[results dashboard](https://aryananandgupta.github.io/nhg-routing-team4/)**: every milestone's charts, and each reported number next to a fresh run. Nothing needs to be run: every plan, schedule and log is already in this repository.
 
 <br>
 
@@ -125,10 +126,10 @@ The two course data files are not public. Put `deliveries.xlsx` and `distances.x
 
 ```bash
 pip install -r Code/requirements.txt
-python reproduce.py            # about 4 min · add --quick for a 30 s check
+python reproduce.py            # about 2-4 min · add --quick for a 30 s check
 ```
 
-It runs the tests, re-solves M1, rebuilds the M2 results, replays the M2 plan in the independent checker, and rebuilds the M3 plan and bound check. Then it prints expected against actual:
+It runs the tests, re-solves M1, rebuilds the M2 results, replays the M2 plan in the independent checker, and rebuilds the M3 plan and bound check. Then it prints expected against actual, saves the run to [`docs/verification.json`](docs/verification.json) and rebuilds the [results dashboard](https://aryananandgupta.github.io/nhg-routing-team4/) (`docs/index.html`), which it opens in your browser. Python 3.11 or newer; on a Mac, type `python3` and `pip3`.
 
 <details>
 <summary>Sample output</summary>

@@ -1,0 +1,203 @@
+{
+  "built": "2026-12-10T21:50:28+00:00",
+  "seconds": 93,
+  "quick": false,
+  "commit": "20e4986",
+  "python": "3.12.10",
+  "platform": "Windows",
+  "numbers": [
+    {
+      "milestone": "tests",
+      "number": "Rule check matches the case article's worked route",
+      "expected": "pass",
+      "got": "pass",
+      "match": "yes"
+    },
+    {
+      "milestone": "tests",
+      "number": "M2 unit tests (fleet, flex days)",
+      "expected": "pass",
+      "got": "pass",
+      "match": "yes"
+    },
+    {
+      "milestone": "m1",
+      "number": "M1 plan, independent checker: miles",
+      "expected": "6,711",
+      "got": "6,711",
+      "match": "yes"
+    },
+    {
+      "milestone": "m1",
+      "number": "M1 plan, independent checker: routes",
+      "expected": "27",
+      "got": "27",
+      "match": "yes"
+    },
+    {
+      "milestone": "m1",
+      "number": "M1 plan, independent checker: all rules hold",
+      "expected": "yes",
+      "got": "yes",
+      "match": "yes"
+    },
+    {
+      "milestone": "m1",
+      "number": "M1 re-solved from scratch (run.py): miles / routes",
+      "expected": "6,711 / 27",
+      "got": "6,711 / 27",
+      "match": "yes"
+    },
+    {
+      "milestone": "m2",
+      "number": "M2 fair baseline (fixed days, mixed fleet): miles",
+      "expected": "7,258",
+      "got": "7,258",
+      "match": "yes"
+    },
+    {
+      "milestone": "m2",
+      "number": "M2 recommended plan: miles",
+      "expected": "6,261",
+      "got": "6,261",
+      "match": "yes"
+    },
+    {
+      "milestone": "m2",
+      "number": "M2 recommended plan: routes",
+      "expected": "30",
+      "got": "30",
+      "match": "yes"
+    },
+    {
+      "milestone": "m2",
+      "number": "M2 recommended plan: vans + straight trucks at once",
+      "expected": "5 + 3",
+      "got": "5 + 3",
+      "match": "yes"
+    },
+    {
+      "milestone": "m2",
+      "number": "M2 saving vs fair baseline: miles",
+      "expected": "-997",
+      "got": "-997",
+      "match": "yes"
+    },
+    {
+      "milestone": "m2",
+      "number": "M2 plan, independent checker: miles / routes",
+      "expected": "6,261 / 30",
+      "got": "6,261 / 30",
+      "match": "yes"
+    },
+    {
+      "milestone": "m2",
+      "number": "M2 plan, independent checker: stores moved",
+      "expected": "87",
+      "got": "87",
+      "match": "yes"
+    },
+    {
+      "milestone": "m2",
+      "number": "M2 plan, independent checker: all rules hold",
+      "expected": "yes",
+      "got": "yes",
+      "match": "yes"
+    },
+    {
+      "milestone": "m3",
+      "number": "M3 lower bound for the M1 week (sum of 5 day floors)",
+      "expected": "6,225.2",
+      "got": "6,225.2",
+      "match": "yes"
+    },
+    {
+      "milestone": "m3",
+      "number": "M1 gap above the bound",
+      "expected": "7.8%",
+      "got": "7.8%",
+      "match": "yes"
+    },
+    {
+      "milestone": "m3",
+      "number": "M3 15-order check: scout floor = exact floor",
+      "expected": "907.0",
+      "got": "907.0",
+      "match": "yes"
+    },
+    {
+      "milestone": "m3",
+      "number": "M3 plan from scout routes: miles",
+      "expected": "6,548",
+      "got": "6,548",
+      "match": "yes"
+    },
+    {
+      "milestone": "m3",
+      "number": "M3 plan gap above the bound",
+      "expected": "5.2%",
+      "got": "5.2%",
+      "match": "yes"
+    }
+  ],
+  "steps": [
+    {
+      "step": "tests/test_rules.py",
+      "milestone": "tests",
+      "seconds": 1.3,
+      "ok": true
+    },
+    {
+      "step": "tests/test_m2.py",
+      "milestone": "tests",
+      "seconds": 2.0,
+      "ok": true
+    },
+    {
+      "step": "tests/independent_check.py",
+      "milestone": "m1",
+      "seconds": 1.1,
+      "ok": true
+    },
+    {
+      "step": "run.py (M1 ladder, ~1.5 min)",
+      "milestone": "m1",
+      "seconds": 25.7,
+      "ok": true
+    },
+    {
+      "step": "run_m2.py --report (~10 s)",
+      "milestone": "m2",
+      "seconds": 4.1,
+      "ok": true
+    },
+    {
+      "step": "tests/independent_check_m2.py",
+      "milestone": "m2",
+      "seconds": 1.3,
+      "ok": true
+    },
+    {
+      "step": "m3/ng_scout.py Mon 3,4 (~1 min)",
+      "milestone": "m3",
+      "seconds": 30.9,
+      "ok": true
+    },
+    {
+      "step": "m3/plan_from_routes.py (~1 min)",
+      "milestone": "m3",
+      "seconds": 26.2,
+      "ok": true
+    }
+  ],
+  "extra": {
+    "m3_plan_by_day": {
+      "Mon": 1338,
+      "Tue": 1371,
+      "Wed": 1193,
+      "Thu": 1402,
+      "Fri": 1244
+    }
+  },
+  "problems": []
+}

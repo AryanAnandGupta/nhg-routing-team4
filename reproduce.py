@@ -1,7 +1,12 @@
 """Reproduce every headline number that runs fast (about 4 minutes), then print one table.
 
-    python reproduce.py            # everything below (about 4 min)
-    python reproduce.py --quick    # skip the three 1-2 min solver runs (about 30 s)
+    python reproduce.py            # everything below (about 2-4 min), then opens the dashboard
+    python reproduce.py --quick    # skip the three solver runs (about 30 s)
+    python reproduce.py --no-open  # don't open the dashboard in a browser
+
+It ends by writing docs/verification.json (every number, expected vs got, and each step's time)
+and building docs/index.html, the results dashboard, from it and the saved results.
+Commit both and GitHub Pages shows the dashboard. Exits with an error if any number doesn't match.
 
 Needs the two data files in Data/ (see Data/README.md) and `pip install -r Code/requirements.txt`.
 Runs on Windows, macOS and Linux. New output goes to out/ (git-ignored). One exception:
@@ -12,11 +17,21 @@ Slow runs are not in this script (see README.md, "Slow runs").
 import csv
 import json
 import os
+import platform
 import re
 import subprocess
 import sys
 import time
+import webbrowser
+from datetime import datetime, timezone
 from pathlib import Path
+
+if sys.version_info < (3, 11):
+    sys.exit(f"Python 3.11 or newer is needed; this is {platform.python_version()} (check with: python --version).")
+try:
+    import numpy, openpyxl, scipy  # noqa: F401,E401  (the solvers need them; fail early with a clear message)
+except ImportError as e:
+    sys.exit(f"Missing package ({e.name}). Run:  pip install -r Code/requirements.txt")
 
 ROOT = Path(__file__).resolve().parent
 CODE = ROOT / "Code"
@@ -24,7 +39,11 @@ OUT = ROOT / "out"
 DAYS = ["Mon", "Tue", "Wed", "Thu", "Fri"]
 
 rows = []          # (number, expected, got, match)
+tags = []          # milestone of each row: tests, m1, m2, m3
+steps = []         # one entry per script run: step, milestone, seconds, ok
+extra = {}         # values the dashboard draws that aren't in the table (per-day M3 miles)
 problems = []
+section = "tests"
 
 
 def run(args, label):
@@ -34,7 +53,12 @@ def run(args, label):
     env = {**os.environ, "PYTHONIOENCODING": "utf-8"}
     p = subprocess.run([sys.executable, *args], cwd=CODE, capture_output=True, text=True,
                        encoding="utf-8", errors="replace", env=env)
-    print(f" {time.perf_counter() - t0:.0f} s{'' if p.returncode == 0 else f'  (exit code {p.returncode})'}")
+    secs = time.perf_counter() - t0
+    print(f" {secs:.0f} s{'' if p.returncode == 0 else f'  (exit code {p.returncode})'}")
+    steps.append({"step": label, "milestone": section, "seconds": round(secs, 1), "ok": p.returncode == 0})
+    (OUT / "logs").mkdir(parents=True, exist_ok=True)
+    safe = re.sub(r"[^A-Za-z0-9_.-]+", "_", label.split(" (")[0]).strip("_")
+    (OUT / "logs" / f"{safe}.log").write_text(p.stdout + p.stderr, encoding="utf-8")
     if p.returncode != 0:
         problems.append(f"{label}: exit code {p.returncode}\n{p.stdout[-800:]}{p.stderr[-800:]}")
     return p.stdout + p.stderr, p.returncode
@@ -43,6 +67,7 @@ def run(args, label):
 def add(number, expected, got):
     match = "-" if str(got).startswith("skipped") else ("yes" if str(expected) == str(got) else "NO")
     rows.append((number, str(expected), str(got), match))
+    tags.append(section)
 
 
 def find(pattern, text, default="not found"):
@@ -51,7 +76,9 @@ def find(pattern, text, default="not found"):
 
 
 def main():
+    global section
     quick = "--quick" in sys.argv[1:]
+    started = datetime.now(timezone.utc)
     for f in ("deliveries.xlsx", "distances.xlsx"):
         if not (ROOT / "Data" / f).exists():
             sys.exit(f"Missing Data/{f}. See Data/README.md: the two course data files go in Data/.")
@@ -66,6 +93,7 @@ def main():
     add("M2 unit tests (fleet, flex days)", "pass", "pass" if rc == 0 and "all M2 tests pass" in text else "fail")
 
     # 2. M1: independent check of the saved plan, then a full re-solve
+    section = "m1"
     text, rc = run(["tests/independent_check.py"], "tests/independent_check.py")
     r, m = find(r"(\d+) routes, ([\d,]+) miles", text)
     add("M1 plan, independent checker: miles", "6,711", m)
@@ -80,6 +108,7 @@ def main():
         add("M1 re-solved from scratch (run.py): miles / routes", "6,711 / 27", f"{m} / {r}")
 
     # 3. M2: table from the saved runs, then an independent replay of the recommended plan
+    section = "m2"
     text, rc = run(["run_m2.py", "--report"], "run_m2.py --report (~10 s)")
     bench = {row["run"]: row for row in csv.DictReader(open(CODE / "results/m2/benchmark_m2.csv", encoding="utf-8"))}
     best, base = bench.get("B_band10_seed2", {}), bench.get("M2_0_fixed_days", {})
@@ -97,6 +126,7 @@ def main():
     add("M2 plan, independent checker: all rules hold", "yes", "yes" if rc == 0 and "ALL RULES PASS" in text else "no")
 
     # 4. M3: the floor (from the saved route logs), the 15-order check and the 6,548-mile plan
+    section = "m3"
     floor = sum(json.load(open(CODE / f"m3/logs/routes_{d}.json", encoding="utf-8"))["floor"] for d in DAYS)
     add("M3 lower bound for the M1 week (sum of 5 day floors)", "6,225.2", f"{floor:,.1f}")
     add("M1 gap above the bound", "7.8%", f"{(m1_miles - floor) / floor:.1%}")
@@ -110,6 +140,8 @@ def main():
         text, rc = run(["m3/plan_from_routes.py", ".", "m3/logs", str(OUT / "m3_plan.csv"), "120"],
                        "m3/plan_from_routes.py (~1 min)")
         (m3,) = find(r"WEEK: best plan from scout routes (\d+) miles", text)
+        extra["m3_plan_by_day"] = {d: int(x) for d, x in re.findall(
+            r"^(\w{3}): scout routes .*?best plan (\d+) in", text, re.M)}
         add("M3 plan from scout routes: miles", "6,548", f"{int(m3):,}" if m3.isdigit() else m3)
         add("M3 plan gap above the bound", "5.2%", f"{(int(m3) - floor) / floor:.1%}" if m3.isdigit() else m3)
 
@@ -128,6 +160,32 @@ def main():
           + (f"; {len(rows) - len(checked)} skipped" if len(rows) > len(checked) else "") + ".")
     for p in problems:
         print("\n" + p)
+
+    # 6. The record and the dashboard (docs/index.html, served by GitHub Pages)
+    record = ROOT / "docs" / "verification.json"
+    if quick and record.exists():      # keep the last full run's values for what --quick skipped
+        old = json.loads(record.read_text("utf-8"))
+        extra.setdefault("m3_plan_by_day", old.get("extra", {}).get("m3_plan_by_day", {}))
+    try:
+        commit = subprocess.run(["git", "rev-parse", "--short", "HEAD"], cwd=ROOT, capture_output=True,
+                                text=True, check=True).stdout.strip()
+    except (OSError, subprocess.CalledProcessError):
+        commit = ""
+    record.write_text(json.dumps({
+        "built": started.isoformat(timespec="seconds"),
+        "seconds": round((datetime.now(timezone.utc) - started).total_seconds()),
+        "quick": quick, "commit": commit,
+        "python": platform.python_version(), "platform": platform.system(),
+        "numbers": [{"milestone": t, "number": r[0], "expected": r[1], "got": r[2], "match": r[3]}
+                    for t, r in zip(tags, rows)],
+        "steps": steps, "extra": extra, "problems": problems,
+    }, indent=2), encoding="utf-8")
+    sys.path.insert(0, str(ROOT / "tools"))
+    import build_dashboard
+    site = build_dashboard.build(ROOT)
+    print(f"\nDashboard: {site.relative_to(ROOT)}  (record: {record.relative_to(ROOT)})")
+    if "--no-open" not in sys.argv[1:]:
+        webbrowser.open(site.as_uri())
     sys.exit(1 if bad or problems else 0)
 
 
