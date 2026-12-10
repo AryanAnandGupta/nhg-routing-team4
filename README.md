@@ -4,6 +4,8 @@ NHG ships 261 orders a week from one depot in Wilmington, MA to 123 stores. We p
 
 IE 7200 Supply Chain Engineering, Northeastern University, Fall 2026.
 
+**Start here: [the final report](reports/NHG_Team4_Final_Report.pdf)** (11 pages). It tells the whole story: every method we tried and what it saved, the recommended plan, how close it is to the best possible, weak spots, next steps and AI use. Nothing needs to be run to review the work; every result is already in this repository.
+
 ## Results
 
 | Milestone | Plan | Result |
@@ -20,7 +22,7 @@ Gap = (plan − bound) ÷ bound. The bound is for the M1 rules (vans, each order
 
 | I want to see… | Where |
 |---|---|
-| The whole project in one document | `reports/NHG_Team4_Final_Report.pdf` (being written; due Dec 14) |
+| The whole project in one document | [`reports/NHG_Team4_Final_Report.pdf`](reports/NHG_Team4_Final_Report.pdf) |
 | The pitch deck | [`reports/NHG_Team4_Pitch_Deck.pdf`](reports/NHG_Team4_Pitch_Deck.pdf) |
 | M1: the method ladder, step by step | [`reports/M1_Progress_Report_Team4.pdf`](reports/M1_Progress_Report_Team4.pdf), [`Code/results/RESULTS.md`](Code/results/RESULTS.md) |
 | M2: mixed fleet and flexible days | [`reports/NHG_Team4_M2_Decision_Memo.pdf`](reports/NHG_Team4_M2_Decision_Memo.pdf), [`Code/results/m2/RESULTS_M2.md`](Code/results/m2/RESULTS_M2.md) |
@@ -65,4 +67,4 @@ Slow runs are not in the script: all 37 M2 runs (about 45 min), one M2 run (abou
 
 Aryan Gupta, Mehek Khan and Rigat Teka. Client case: NHG. Instructor: Prof. Paul Pei.
 
-We used AI tools (Claude and Claude Code) for code, checks and writing. Every use is logged with how we checked it in [`docs/AI_USAGE.md`](docs/AI_USAGE.md).
+We used AI tools (Claude, Claude Code and Claude Slides) for code, checks and writing. Every use is logged with how we checked it in [`docs/AI_USAGE.md`](docs/AI_USAGE.md).
