@@ -4,7 +4,7 @@ NHG ships 261 orders a week from one depot in Wilmington, MA to 123 stores. We p
 
 IE 7200 Supply Chain Engineering, Northeastern University, Fall 2026.
 
-**Start here: [the final report](reports/NHG_Team4_Final_Report.pdf)** (11 pages). It tells the whole story: every method we tried and what it saved, the recommended plan, how close it is to the best possible, weak spots, next steps and AI use. Nothing needs to be run to review the work; every result is already in this repository.
+**Start here: [the final report](reports/NHG_Team4_Final_Report.pdf)** (12 pages). It tells the whole story: every method we tried and what it saved, the recommended plan, how close it is to the best possible, weak spots, next steps and AI use. Nothing needs to be run to review the work; every result is already in this repository.
 
 ## Results
 
