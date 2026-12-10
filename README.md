@@ -1,5 +1,7 @@
 # NHG weekly truck routing (IE 7200, Team 4)
 
+[![code-health](https://github.com/AryanAnandGupta/nhg-routing-team4/actions/workflows/ci.yml/badge.svg)](https://github.com/AryanAnandGupta/nhg-routing-team4/actions/workflows/ci.yml)
+
 NHG ships 261 orders a week from one depot in Wilmington, MA to 123 stores. We plan the weekly truck routes with as few road miles as possible, and every route keeps the truck-space, store-hours and driver-hours rules.
 
 IE 7200 Supply Chain Engineering, Northeastern University, Fall 2026.
