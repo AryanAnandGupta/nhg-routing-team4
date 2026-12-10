@@ -38,7 +38,8 @@ jobs:
 
       - name: Unloading-rule test (needs no data)
         working-directory: Code
-        run: python -c "import sys; sys.path.insert(0, 'tests'); import test_rules; test_rules.test_unload_rule(); print('unloading rule: ok')"
+        run: |
+          python -c "import sys; sys.path.insert(0, 'tests'); import test_rules; test_rules.test_unload_rule(); print('unloading rule ok')"
 
       - name: No course files in the repo
         run: |
