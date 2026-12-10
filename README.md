@@ -46,14 +46,12 @@ Northeastern Home Goods ships **261 orders a week** from one warehouse in Wilmin
 
 ```mermaid
 flowchart LR
-    D[("Orders and<br>road miles")] --> E["Rule engine<br>space · store hours · driver hours"]
-    E --> M1["<b>M1</b> · 7 methods<br>8,561 → 6,711 mi"]
-    E --> M2["<b>M2</b> · fleet + flexible days<br>7,258 → 6,261 mi"]
-    E --> M3["<b>M3</b> · column generation<br>floor 6,225.2 mi"]
-    M1 --> C{"3 independent<br>checkers"}
-    M2 --> C
-    M3 --> C
-    C --> R[("Plans, schedules,<br>benchmarks")]
+    D[("Case data")] --> E["Rule engine"]
+    E --> M1["M1 · 7 methods<br><b>6,711 mi</b>"]
+    E --> M2["M2 · fleet + days<br><b>6,261 mi</b>"]
+    E --> M3["M3 · column generation<br><b>floor 6,225 mi</b>"]
+    M1 & M2 & M3 --> C{{"3 checkers"}}
+    C --> R[("Results")]
 ```
 
 - **One rule engine, three milestones.** Every method calls the same check for truck space, the 8 AM to 6 PM store window, and the 11 h driving / 14 h duty / 10 h rest rules, so no plan can quietly break a rule.
