@@ -1,6 +1,6 @@
 # Runbook: running the NHG routing tool each week
 
-For an NHG dispatcher or analyst. It covers setup, the weekly run, what to do when something goes wrong, and what the tool cannot do. Every command runs from the `Code/` folder.
+For an NHG dispatcher or analyst. It covers setup, the weekly run, what to do when something goes wrong, and what the tool cannot do. Setup (section 1) runs from the repo root; every command after that runs from the `Code/` folder.
 
 ## 1. Set up once
 
@@ -21,7 +21,7 @@ Store delivery days are a one-time decision. Choose them once (step A), then rou
 
 | Step | Command | Time | Output |
 |---|---|---|---|
-| A1 | `python run_m2.py --only B_band10_seed2` | about 4 min | `results/m2/best_delivery_days.csv`: old and new days per store |
+| A1 | `python run_m2.py --only B_band10_seed2` | about 3 min | `results/m2/best_delivery_days.csv`: old and new days per store |
 | A2 | Tell stores their new days. Update the `DayOfWeek` column of the orders file to match | – | – |
 
 **B. Every week: route the week's orders**
@@ -30,7 +30,7 @@ Store delivery days are a one-time decision. Choose them once (step A), then rou
 |---|---|---|---|
 | B1 | Save last week's `Code/results/m2/` somewhere else, then empty `Code/results/m2/runs/` (see "Software limitations", item 3) | – | – |
 | B2 | Put the week's `deliveries.xlsx` in `Data/`. Same sheets (`OrderTable`, `LocationTable`) and same columns as the course file | – | – |
-| B3 | `python run_m2.py --only M2_0_fixed_days` (mixed fleet, days as in the file) | about 1.5 min | `results/m2/plans/M2_0_fixed_days_plan.csv`: one row per route, with truck type, stops in order, miles, leave and return times |
+| B3 | `python run_m2.py --only M2_0_fixed_days` (mixed fleet, days as in the file) | about 20 s | `results/m2/plans/M2_0_fixed_days_plan.csv`: one row per route, with truck type, stops in order, miles, leave and return times |
 | B4 | `python tests/independent_check_m2.py results/m2/plans/M2_0_fixed_days_check_input.txt --band -1` (`-1` = days are fixed, so no day-balance check) | 2 s | Must print `ALL RULES PASS` |
 | B5 | Hand each driver their route row: day, truck type, order of stops, leave time | – | – |
 

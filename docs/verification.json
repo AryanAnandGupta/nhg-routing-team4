@@ -1,8 +1,8 @@
 {
-  "built": "2026-12-10T21:50:28+00:00",
-  "seconds": 93,
+  "built": "2026-12-11T00:52:33+00:00",
+  "seconds": 86,
   "quick": false,
-  "commit": "20e4986",
+  "commit": "3bef202",
   "python": "3.12.10",
   "platform": "Windows",
   "numbers": [
@@ -144,49 +144,49 @@
     {
       "step": "tests/test_rules.py",
       "milestone": "tests",
-      "seconds": 1.3,
+      "seconds": 2.1,
       "ok": true
     },
     {
       "step": "tests/test_m2.py",
       "milestone": "tests",
-      "seconds": 2.0,
+      "seconds": 3.3,
       "ok": true
     },
     {
       "step": "tests/independent_check.py",
       "milestone": "m1",
-      "seconds": 1.1,
+      "seconds": 1.7,
       "ok": true
     },
     {
-      "step": "run.py (M1 ladder, ~1.5 min)",
+      "step": "run.py (M1 ladder, ~30 s to 1.5 min)",
       "milestone": "m1",
-      "seconds": 25.7,
+      "seconds": 27.8,
       "ok": true
     },
     {
       "step": "run_m2.py --report (~10 s)",
       "milestone": "m2",
-      "seconds": 4.1,
+      "seconds": 4.7,
       "ok": true
     },
     {
       "step": "tests/independent_check_m2.py",
       "milestone": "m2",
-      "seconds": 1.3,
+      "seconds": 1.8,
       "ok": true
     },
     {
-      "step": "m3/ng_scout.py Mon 3,4 (~1 min)",
+      "step": "m3/ng_scout.py Mon 3,4 (~30 s to 1.5 min)",
       "milestone": "m3",
-      "seconds": 30.9,
+      "seconds": 23.2,
       "ok": true
     },
     {
-      "step": "m3/plan_from_routes.py (~1 min)",
+      "step": "m3/plan_from_routes.py (~30 s to 1.5 min)",
       "milestone": "m3",
-      "seconds": 26.2,
+      "seconds": 20.7,
       "ok": true
     }
   ],

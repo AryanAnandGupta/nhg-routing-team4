@@ -1,10 +1,10 @@
-"""Reproduce every headline number that runs fast (about 4 minutes), then print one table.
+"""Reproduce every headline number that runs fast (about 2-5 minutes), then print one table.
 
-    python reproduce.py            # everything below (about 2-4 min), then opens the dashboard
-    python reproduce.py --quick    # skip the three solver runs (about 30 s)
+    python reproduce.py            # everything below (about 2-5 min), then rebuilds and opens the dashboard
+    python reproduce.py --quick    # skip the three solver runs (about 30 s); the dashboard is left as is
     python reproduce.py --no-open  # don't open the dashboard in a browser
 
-It ends by writing docs/verification.json (every number, expected vs got, and each step's time)
+A full run ends by writing docs/verification.json (every number, expected vs got, and each step's time)
 and building docs/index.html, the results dashboard, from it and the saved results.
 Commit both and GitHub Pages shows the dashboard. Exits with an error if any number doesn't match.
 
@@ -103,7 +103,7 @@ def main():
     if quick:
         add("M1 re-solved from scratch (run.py): miles / routes", "6,711 / 27", "skipped (--quick)")
     else:
-        text, rc = run(["run.py", "--out", str(OUT / "m1")], "run.py (M1 ladder, ~1.5 min)")
+        text, rc = run(["run.py", "--out", str(OUT / "m1")], "run.py (M1 ladder, ~30 s to 1.5 min)")
         r, m = find(r"Best: .*?(\d+) routes, ([\d,]+) miles", text)
         add("M1 re-solved from scratch (run.py): miles / routes", "6,711 / 27", f"{m} / {r}")
 
@@ -135,10 +135,10 @@ def main():
         add("M3 plan from scout routes: miles", "6,548", "skipped (--quick)")
         add("M3 plan gap above the bound", "5.2%", "skipped (--quick)")
     else:
-        text, rc = run(["m3/ng_scout.py", ".", "Mon", "3,4"], "m3/ng_scout.py Mon 3,4 (~1 min)")
+        text, rc = run(["m3/ng_scout.py", ".", "Mon", "3,4"], "m3/ng_scout.py Mon 3,4 (~30 s to 1.5 min)")
         add("M3 15-order check: scout floor = exact floor", "907.0", find(r"FLOOR\s+([\d.]+)", text)[0])
         text, rc = run(["m3/plan_from_routes.py", ".", "m3/logs", str(OUT / "m3_plan.csv"), "120"],
-                       "m3/plan_from_routes.py (~1 min)")
+                       "m3/plan_from_routes.py (~30 s to 1.5 min)")
         (m3,) = find(r"WEEK: best plan from scout routes (\d+) miles", text)
         extra["m3_plan_by_day"] = {d: int(x) for d, x in re.findall(
             r"^(\w{3}): scout routes .*?best plan (\d+) in", text, re.M)}
@@ -161,11 +161,12 @@ def main():
     for p in problems:
         print("\n" + p)
 
-    # 6. The record and the dashboard (docs/index.html, served by GitHub Pages)
+    # 6. The record and the dashboard (docs/index.html, served by GitHub Pages).
+    #    A --quick run skips four numbers, so it does not replace the full run's record:
+    #    it saves its own copy in out/ and leaves docs/ as it was.
     record = ROOT / "docs" / "verification.json"
-    if quick and record.exists():      # keep the last full run's values for what --quick skipped
-        old = json.loads(record.read_text("utf-8"))
-        extra.setdefault("m3_plan_by_day", old.get("extra", {}).get("m3_plan_by_day", {}))
+    if quick:
+        record = OUT / "verification_quick.json"
     try:
         commit = subprocess.run(["git", "rev-parse", "--short", "HEAD"], cwd=ROOT, capture_output=True,
                                 text=True, check=True).stdout.strip()
@@ -180,11 +181,16 @@ def main():
                     for t, r in zip(tags, rows)],
         "steps": steps, "extra": extra, "problems": problems,
     }, indent=2), encoding="utf-8")
-    sys.path.insert(0, str(ROOT / "tools"))
-    import build_dashboard
-    site = build_dashboard.build(ROOT)
-    print(f"\nDashboard: {site.relative_to(ROOT)}  (record: {record.relative_to(ROOT)})")
-    if "--no-open" not in sys.argv[1:]:
+    site = ROOT / "docs" / "index.html"
+    if quick:
+        print(f"\nQuick record: {record.relative_to(ROOT)}. The dashboard keeps the last full run "
+              f"(run without --quick to refresh it).")
+    else:
+        sys.path.insert(0, str(ROOT / "tools"))
+        import build_dashboard
+        site = build_dashboard.build(ROOT)
+        print(f"\nDashboard: {site.relative_to(ROOT)}  (record: {record.relative_to(ROOT)})")
+    if "--no-open" not in sys.argv[1:] and site.exists():
         webbrowser.open(site.as_uri())
     sys.exit(1 if bad or problems else 0)
 

@@ -122,14 +122,14 @@ The independent checkers share no code with the engine: they read the raw spread
 
 ## Reproduce
 
-The two course data files are not public. Put `deliveries.xlsx` and `distances.xlsx` in [`Data/`](Data/README.md), then:
+The two course data files are not public. Put `deliveries.xlsx` and `distances.xlsx` in [`Data/`](Data/README.md) (in our submitted zip they are already there), then:
 
 ```bash
 pip install -r Code/requirements.txt
-python reproduce.py            # about 2-4 min · add --quick for a 30 s check
+python reproduce.py            # about 2-5 min · add --quick for a 30 s check
 ```
 
-It runs the tests, re-solves M1, rebuilds the M2 results, replays the M2 plan in the independent checker, and rebuilds the M3 plan and bound check. Then it prints expected against actual, saves the run to [`docs/verification.json`](docs/verification.json) and rebuilds the [results dashboard](https://aryananandgupta.github.io/nhg-routing-team4/) (`docs/index.html`), which it opens in your browser. Python 3.11 or newer; on a Mac, type `python3` and `pip3`.
+It runs the tests, re-solves M1, rebuilds the M2 results, replays the M2 plan in the independent checker, and rebuilds the M3 plan and bound check. Then it prints expected against actual, saves the run to [`docs/verification.json`](docs/verification.json) and rebuilds the [results dashboard](https://aryananandgupta.github.io/nhg-routing-team4/) (`docs/index.html`), which it opens in your browser. `--quick` only prints its table and leaves the dashboard as it was. Python 3.11 or newer (CI uses 3.12); on a Mac, type `python3` and `pip3`.
 
 <details>
 <summary>Sample output</summary>

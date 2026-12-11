@@ -7,7 +7,7 @@ This is the detailed reference for the code. The short front page is [`../README
 ```
 pip install -r requirements.txt
 python run_m2.py                      # all 37 runs + the report (about 45 min on one core)
-python run_m2.py --only A_band10      # one run; --list shows them all (about 4 min for B_band10_seed2)
+python run_m2.py --only A_band10      # one run; --list shows them all (about 3 min for B_band10_seed2)
 python run_m2.py --report             # rebuild results/m2/ from the saved runs (about 10 s)
 python run_m2.py --group band --missing      # Method B band sweep (6 bands x 3 seeds), only unsaved runs
 python run_m2.py --group penalty --missing   # disruption trade-off at +/-10% (penalty 5/10/20/50 x 3 seeds)

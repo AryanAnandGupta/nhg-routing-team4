@@ -16,10 +16,16 @@ from __future__ import annotations
 import csv
 import json
 import math
+import re
 import subprocess
 from datetime import datetime
 from html import escape
 from pathlib import Path
+
+
+def mn(text: str) -> str:
+    """Typeset minus signs: '-997' -> '−997'."""
+    return re.sub(r"(?<![\w.])-(?=\d)", "−", str(text))
 
 DAYS = ["Mon", "Tue", "Wed", "Thu", "Fri"]
 DAY_NAMES = dict(zip(DAYS, ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"]))
@@ -201,7 +207,7 @@ def hero(d: dict) -> str:
       <p class="hero-lede">Weekly truck routes for Northeastern Home Goods: 261 orders from one warehouse in Wilmington, MA
       to 123 stores across New England. Every figure here comes from a fresh run of our code, and every plan is replayed
       by checkers that share no code with the engine.</p>
-      <div class="hero-meta">{badge}<span class="built">Built {when} · <code>{escape(v.get("commit") or "n/a")}</code> ·
+      <div class="hero-meta">{badge}<span class="built">Checked {when} at <code>{escape(v.get("commit") or "n/a")}</code> ·
       Python {escape(v["python"])} · {v["seconds"]} s</span></div>
     </div>
     {map_svg(d["map"])}
@@ -244,8 +250,8 @@ def overview(d: dict) -> str:
         badge = {"yes": f'<span class="badge good">{ICONS["check"]}<span class="bt">Match</span></span>',
                  "NO": '<span class="badge bad">✗<span class="bt"> Differs</span></span>'}.get(
             r["match"], '<span class="badge skip">–<span class="bt"> Skipped</span></span>')
-        trs.append(f'<tr><td>{escape(r["number"])}</td><td class="num">{escape(r["expected"])}</td>'
-                   f'<td class="num">{escape(r["got"])}</td><td>{badge}</td></tr>')
+        trs.append(f'<tr><td>{escape(r["number"])}</td><td class="num">{mn(escape(r["expected"]))}</td>'
+                   f'<td class="num">{mn(escape(r["got"]))}</td><td>{badge}</td></tr>')
     frac = len(ok) / len(checked) if checked else 0
     ring = (f'<svg class="ring" viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="52" class="ring-bg"/>'
             f'<circle cx="60" cy="60" r="52" class="ring-fg" pathLength="1" style="--p:{frac:.4f}"/></svg>')
@@ -341,7 +347,8 @@ def tab_m2(d: dict) -> str:
         ("Out at once", f'{best["vans_at_once"]} + {best["straight_trucks_at_once"]}', "vans + straight trucks"),
         ("Stores on new days", best["stores_with_changed_days"], ""),
         ("Average fill", pct(best["avg_fill"]), ""),
-        ("Daily load", f'{float(best["max_day_cube_vs_avg"]):+.1%} / {float(best["min_day_cube_vs_avg"]):+.1%}', "busiest / quietest vs average")])}
+        ("Busiest day", mn(f'{float(best["max_day_cube_vs_avg"]):+.1%}'),
+         mn(f'load vs average; quietest {float(best["min_day_cube_vs_avg"]):+.1%}'))])}
 <div class="grid2">
   <div class="card"><h3>Three ways to plan the same week</h3>{bars(items, vmax, note="Bars start at zero. Each bar is a full week with straight trucks where needed.")}</div>
   <div class="card"><h3>The recommended plan, day by day</h3>{bars(day_items, day_max)}</div>
@@ -404,11 +411,11 @@ def tab_reproduce(d: dict) -> str:
 {head("Reproduce", "Run it yourself",
       f'The two course data files are not public. Put <code>deliveries.xlsx</code> and <code>distances.xlsx</code> in {link(repo, "Data/README.md", "<code>Data/</code>")}, then:')}
 <div class="cmd"><div class="cmd-bar"><i></i><i></i><i></i><span>terminal</span></div><pre><code><span class="pr">$</span> pip install -r Code/requirements.txt
-<span class="pr">$</span> python reproduce.py   <span class="cm"># about 2-4 min · --quick for 30 s</span></code></pre>
+<span class="pr">$</span> python reproduce.py   <span class="cm"># about 2-5 min · --quick for 30 s</span></code></pre>
 <button type="button" class="copy" data-copy="pip install -r Code/requirements.txt&#10;python reproduce.py">Copy</button></div>
 <p class="note">Python 3.11 or newer. On a Mac, type <code>python3</code> and <code>pip3</code>. It re-solves, re-checks, compares
-every number, rebuilds this page and opens it.</p>
-<div class="card flush"><h3 class="pad">The last run, step by step</h3><div class="tbl bare"><table><thead><tr><th>Step</th><th>Part</th>
+every number, rebuilds this page and opens it. <code>--quick</code> only prints its table.</p>
+<div class="card flush"><h3 class="pad">The last run, step by step</h3><div class="tbl bare"><table class="steps"><thead><tr><th>Step</th><th>Part</th>
 <th class="tbar-h"><span class="sr">Share of run time</span></th><th class="num">Time</th><th><span class="sr">Result</span></th></tr></thead>
 <tbody>{rows}</tbody></table></div></div>
 <p class="files">Longer runs (all 37 M2 runs, about 45 min; one full M3 day, 5 to 14 min) {link(repo, "Code/README.md", "Code/README.md")}
@@ -605,7 +612,7 @@ details[open] summary{margin-bottom:.8rem}details[open] summary::before{transfor
 .files a:hover{text-decoration:none;border-color:var(--blue)}
 
 /* links */
-.links{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}
+.links{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;margin-bottom:3.5rem}
 .lk{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:1.3rem;
 box-shadow:var(--shadow);transition:transform .2s,border-color .2s}
 .lk:hover{text-decoration:none;transform:translateY(-2px);border-color:var(--blue)}
@@ -639,7 +646,9 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem
 }
 @media (max-width:640px){
   .wrap{padding:0 1rem}.hd{height:auto;flex-wrap:wrap;gap:.6rem;padding:.7rem 0}.brand{order:1}.gh{order:2}
-  nav{order:3;width:100%}.gh span{display:none}
+  nav{order:3;width:100%;-webkit-mask-image:linear-gradient(90deg,#000 80%,transparent);mask-image:linear-gradient(90deg,#000 80%,transparent)}
+  nav.end{-webkit-mask-image:none;mask-image:none}.gh span{display:none}
+  .steps .bt{display:none}.steps td:nth-child(2),.steps th:nth-child(2){display:none}.steps code{font-size:.78rem;word-break:break-all}
   .hero{border-radius:20px;margin-top:1rem}.hero-in{padding:1.8rem 1.2rem .4rem}.hero-lede{font-size:.95rem}
   .hfig{padding:1.1rem 1.1rem 1.2rem}
   .sh{margin-top:2.6rem}.card{padding:1.1rem}
@@ -660,6 +669,8 @@ const tabs=[...document.querySelectorAll('nav [role=tab]')],panels=[...document.
 function show(id,push){if(!panels.some(p=>p.id==='p-'+id))id='overview';
  tabs.forEach(t=>{const on=t.dataset.tab===id;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1;});
  panels.forEach(p=>p.hidden=p.id!=='p-'+id);
+ const sel=tabs.find(t=>t.dataset.tab===id),nv=sel.parentElement;
+ nv.scrollTo({left:Math.max(0,sel.offsetLeft-nv.offsetLeft-nv.clientWidth/2+sel.offsetWidth/2)});
  if(push)history.replaceState(null,'','#'+id);
  if(push)window.scrollTo({top:0});}
 tabs.forEach(t=>t.addEventListener('click',()=>show(t.dataset.tab,true)));
@@ -667,6 +678,8 @@ document.querySelectorAll('[data-goto]').forEach(a=>a.addEventListener('click',e
 document.querySelector('nav').addEventListener('keydown',e=>{const i=tabs.findIndex(t=>t.getAttribute('aria-selected')==='true');
  const k={ArrowRight:1,ArrowLeft:-1}[e.key];if(k){const n=tabs[(i+k+tabs.length)%tabs.length];show(n.dataset.tab,true);n.focus();}});
 show(location.hash.slice(1)||'overview',false);
+addEventListener('hashchange',()=>show(location.hash.slice(1)||'overview',false));
+{const nv=document.querySelector('nav'),f=()=>nv.classList.toggle('end',nv.scrollLeft+nv.clientWidth>=nv.scrollWidth-4);nv.addEventListener('scroll',f,{passive:true});addEventListener('resize',f);f();}
 document.querySelector('.map')?.classList.add('anim');
 const tip=document.getElementById('tip');
 function place(el,x,y){tip.textContent=el.dataset.tip;tip.classList.add('on');const r=tip.getBoundingClientRect();
