@@ -2,6 +2,8 @@
 
 The course allows AI tools when their use is documented (brief, sections 5 and 12). One row per real use.
 
+Everything here is Team 4's work (Aryan Gupta, Mehek Khan, Rigat Teka); AI helped and every row says how we checked what it gave us. "Who" is the team member who ran the tool. Mehek's AI-assisted work, the first deck content (Claude Slides) and the repo skeleton the dashboard was adapted from, is in the Dec 9 deck row and the Dec 10 dashboard row that built on it.
+
 | Date | Who | Tool | What it was for | How we checked it |
 |---|---|---|---|---|
 | Nov 2026 (before Nov 19) | Aryan | Claude (claude.ai chat) | Explored the problem: crews-first vs miles-first goals, three first-plan trials (greedy nearest, greedy farthest, savings) | Re-ran them in our code (`run.py`, steps 1–3). Greedy nearest matched (8,561 mi) and savings matched on miles (6,886). Savings came out at 30 routes, not 29, because order 7 (the Wilmington store) rides alone until step 4. |
