@@ -296,10 +296,10 @@ def tab_m1(d: dict) -> str:
         })
     run_s = sum(float(r["runtime_s"]) for r in m1)
     rows = "".join(
-        f'<tr{" class=hl" if r is best else ""}><td class="num">{r["step"]}</td><td>{escape(r["method"])}</td><td>{escape(r["starts_from"])}</td>'
+        f'<tr{" class=best" if r is best else ""}><td class="num">{r["step"]}</td><td>{escape(r["method"])}</td><td>{escape(r["starts_from"])}</td>'
         f'<td class="num">{n0(r["miles"])}</td><td class="num">{r["routes"]}</td><td class="num">{r["vans_at_once"]}</td>'
         f'<td class="num">{r["avg_fill_pct"]}%</td><td class="num">{float(r["runtime_s"]):.2f}</td>'
-        f'<td class="wrap">{escape(r["what_it_does"])}</td></tr>' for r in m1)
+        f'<td class="desc">{escape(r["what_it_does"])}</td></tr>' for r in m1)
     return f'''
 {head("Milestone 1", "Seven methods, each starting from the last",
       "Vans only, each store on its usual day. Weekly road miles from <code>distances.xlsx</code>; the blue bar is the plan we kept.")}
@@ -335,7 +335,7 @@ def tab_m2(d: dict) -> str:
                   "tip": f'{DAY_NAMES[x]}: {int(best[f"miles_{x}"]):,} mi in {best[f"routes_{x}"]} routes, '
                          f'{int(float(best[f"cube_{x}"])):,} ft³ delivered'} for x in DAYS]
     rows = "".join(
-        f'<tr{" class=hl" if k == "B_band10_seed2" else ""}><td><code>{escape(k)}</code></td><td>{escape(r["method"])}</td>'
+        f'<tr{" class=best" if k == "B_band10_seed2" else ""}><td><code>{escape(k)}</code></td><td>{escape(r["method"])}</td>'
         f'<td>{escape(r["balance_band"])}</td><td class="num">{n0(r["miles"])}</td><td class="num">{r["routes"]}</td>'
         f'<td class="num">{r["vans_at_once"]} + {r["straight_trucks_at_once"]}</td><td class="num">{r["stores_with_changed_days"]}</td>'
         f'<td class="num">{float(r["run_time_s"]):.0f}</td></tr>' for k, r in m2.items())
@@ -594,7 +594,7 @@ th,td{padding:.7rem 1rem;border-bottom:1px solid var(--line2);text-align:left;ve
 thead th{font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--ink3);font-weight:600;white-space:nowrap}
 tbody tr:last-child td{border-bottom:0}tbody tr:not(.grp):hover td{background:color-mix(in srgb,var(--track) 55%,transparent)}
 .num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
-td.wrap{min-width:16rem;color:var(--ink2)}tr.hl td{background:color-mix(in srgb,var(--blue) 8%,transparent)}
+td.desc{min-width:16rem;color:var(--ink2)}tr.best td{background:color-mix(in srgb,var(--blue) 8%,transparent)}
 tr.grp th{background:var(--bg);font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--ink2);padding:.5rem 1rem}
 .verify td:last-child{width:1%;white-space:nowrap}
 .badge{display:inline-flex;align-items:center;gap:.3rem;font-size:.74rem;font-weight:650;padding:.2rem .6rem;border-radius:99px}
